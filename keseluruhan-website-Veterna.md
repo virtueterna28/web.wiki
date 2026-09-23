@@ -1,27 +1,36 @@
 Buatkan sebuah website angkatan dengan modern, elegan, dan informatif untuk " Virtu Eterna ", sebuah angkatan  ke 28 di lingkungan SMA pondok pesantren Ar-Rohmah putra Malang pada tahun 2024 - 2027 .Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, dan dibuka dengan tulisan basmalah serta tulisaan welcome, 
-buat image slider di bagian home page bagian header dengan image ukuran 16.9 berikut : 
+
+buat image slider di bagian home page bagian header dengan image ukuran 16.9 berikut :
+
+ 
 https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
 https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
 https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
+
 logo angkatan dengan ini : 
 https://i.ibb.co.com/ccPhq5Wd/logo-removebg-preview-1.png
 Tampilkan bagian-bagian berikut di halaman utama:
+
+
 A.	Beranda 
 1.	Profil Veterna
 Virtu Eterna (Veterna) adalah nama angkatan di SMA Ar-Rohmah Putra yang memiliki ikatan solidaritas yang tinggi dan salah satu angkatan paling disiplin dari padan angkatan yang lainnya serta memiliki tujuan yang yang abadi. 
 Gambar profil veterna ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
 Gambar tersebut dilengkapi tulisan di bawahnya yaitu: seluruh kader veterna
 Gambar diletakkan di kanan dan deskripsi di kiri
+
 2.	Logo Veterna 
 logo veterna tersebut mngambil refrenssi dari makna “virtu eterna” yang kebajikan yang abadi sehingga menjadikan angkatan yang solid dan kokoh terhadap menghadapi Logo resmi Partai Demokrat di Indonesia menampilkan bintang segitiga berwarna keemasan di dalam lingkaran biru yang sering dijuluki publik sebagai "lambang Mercy" karena kemiripannya.
 Gmabar logo veterna ukuran 16.9 : https://i.ibb.co.com/Kzsn6L9n/Untitled-design.jpg
 Gambar tersebut dilengkapi tulisan di bawahnya yaitu: bintang biru
 Gambar diletakkan di kanan dan deskripsi di kiri
+
 3.	Maskot Veterna
 Maskot veterna tersebut mngambil refrenssi dari makna “virtu eterna” yang kebajikan yang abadi sehingga menjadikan angkatan yang solid dan kokoh terhadap menghadapi Logo resmi Partai Demokrat di Indonesia menampilkan bintang segitiga berwarna keemasan di dalam lingkaran biru yang sering dijuluki publik sebagai "lambang Mercy" karena kemiripannya.
 gambar maskot : https://i.ibb.co.com/qYLDsMps/XXVIII.png 
 Gambar tersebut dilengkapi tulisan di bawahnya yaitu: burung hantu putih
 Gambar diletakkan di kiri dan deskripsi di kanan
+
 4.	Sambutan ketua angkatan: 
 Assalamu’alaikum Warahmatullahi Wabarakatuh,
 Selamat pagi/siang, salam sejahtera untuk kita semua,
@@ -35,9 +44,11 @@ Dan untuk teman-temanku, perpisahan ini bukanlah akhir dari segalanya. Perjalana
 Mohon maaf atas segala kesalahan dan kekhilafan selama kita bersama. Sukses selalu untuk kita semua!
 Wabillahi taufiq wal hidayah, 
 Wassalamu’alaikum Warahmatullahi Wabarakatuh.
+
 Foto ketua angkatan ukuran 1.1: https://i.ibb.co.com/3mxKpf4b/wdwdwdwd.png 
 Gambar tersebut dilengkapi tulisan di bawahnya yaitu: Muhammad Dzaky Ammar
 Gambar diletakkan di kiri dan deskripsi sambutan di kanan
+
 5.	sambutan Koordinator Website
 Assalamu’alaikum Warahmatullahi Wabarakatuh.
 Alhamdulillahirabbil ‘alamin, washalatu wasalamu ‘ala asyrafil anbiya’i wal mursalin, wa ‘ala alihi washabihi ajma’in. Amma ba'du.
@@ -102,6 +113,7 @@ Instagram : https://i.ibb.co.com/SXfnj442/ig.png
 Tiktok : https://i.ibb.co.com/rRsMT240/tiktok.png
 Youtube : https://i.ibb.co.com/tMrZjRZx/yt.png
 
+
 B.	Galery
 pada bagian header, harus sesuai dengan konsep home page
 1.	Galery veterna 
@@ -110,15 +122,19 @@ Foto:
 
 
 foto terbebut berjumlah 50 foto yang diacak dengan berbagi ukuran seperti 16.9, 1.1 dan 9.16
+
+
 2.	Only members
 Disediakan sebuah kolom untuk menuju ke sebuah link pada kolom yang disediakan. Kolom tersebut menyediakan tombol lanjutkan dan gambar di sebelah kanan.
 bar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
 Gambar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg 
 Link yang dituju: https://www.instagram.com/isyanzzz_/ 
+
 3.	Lagu kebanggaan veterna 
 ukuran 9.16 besar
 https://i.ibb.co.com/LzkpPmxC/kop-surat-veterna-a4-1.jpg
 https://i.ibb.co.com/LzkpPmxC/kop-surat-veterna-a4-1.jpg
+
 C.	Outfit
 pada bagian header, harus sesuai dengan konsep home page 
 
