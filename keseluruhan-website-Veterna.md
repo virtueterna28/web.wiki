@@ -131,7 +131,7 @@ foto terbebut berjumlah 50 foto yang diacak dengan berbagi ukuran seperti 16.9, 
 2.	Only members
 Disediakan sebuah kolom untuk menuju ke sebuah link pada kolom yang disediakan. Kolom tersebut menyediakan tombol lanjutkan dan gambar di sebelah kanan.
 Gambar ukuran 16.9 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/gallery/foto%20perwakilan%20kelas%20.png?raw=true 
-Link yang dituju: https://www.instagram.com/isyanzzz_/ 
+Link yang dituju: https://virtueterna28.github.io/v-cloud/
 
 3.	Lagu kebanggaan veterna 
 ukuran 9.16 besar
