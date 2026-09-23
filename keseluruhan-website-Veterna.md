@@ -45,7 +45,7 @@ Mohon maaf atas segala kesalahan dan kekhilafan selama kita bersama. Sukses sela
 Wabillahi taufiq wal hidayah, 
 Wassalamu’alaikum Warahmatullahi Wabarakatuh.
 
-Foto ketua angkatan ukuran 1.1: https://i.ibb.co.com/3mxKpf4b/wdwdwdwd.png 
+Foto ketua angkatan ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/ammar.jpg?raw=true 
 Gambar tersebut dilengkapi tulisan di bawahnya yaitu: Muhammad Dzaky Ammar
 Gambar diletakkan di kiri dan deskripsi sambutan di kanan
 
@@ -61,7 +61,7 @@ Kami menyadari website ini masih jauh dari kata sempurna. Oleh karena itu, kami 
 Semoga Allah SWT mencatat ikhtiar kecil kita ini sebagai amal jariyah yang membawa keberkahan.
 Nasrun minallah wa fathun qariib. Wassalamu’alaikum Warahmatullahi Wabarakatuh.
 
-Foto ketua angkatan ukuran 1.1: https://i.ibb.co.com/3mxKpf4b/wdwdwdwd.png 
+Foto ketua angkatan ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/damas.jpeg?raw=true 
 Gambar tersebut dilengkapi tulisan di bawahnya yaitu: Abhipraya Damas Okta Ardana
 
 
@@ -69,9 +69,9 @@ Gambar tersebut dilengkapi tulisan di bawahnya yaitu: Abhipraya Damas Okta Ardan
 -	Akh. 
 Foto ukuran 1.1 : 
 Deskripsi: sering memenangkan berbagi prestasi yang tidak di dudg duga dintaranya
-= juara 1 lomba tidur
-= juara 1 lomba angkat beban
-= juara 1 makan kerupuk 
+= juara 1 
+= juara 1 
+= juara 1 
 -	Akh. 
 Foto ukuran 1.1: 
 Deskripsi: sering memenangkan berbagi prestasi yang tidak di dudg duga dintaranya
@@ -124,13 +124,13 @@ Disusun dengan foto acak tetapi rapi
 Foto:
 
 
+
 foto terbebut berjumlah 50 foto yang diacak dengan berbagi ukuran seperti 16.9, 1.1 dan 9.16
 
 
 2.	Only members
 Disediakan sebuah kolom untuk menuju ke sebuah link pada kolom yang disediakan. Kolom tersebut menyediakan tombol lanjutkan dan gambar di sebelah kanan.
-bar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
-Gambar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg 
+Gambar ukuran 16.9 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/gallery/foto%20perwakilan%20kelas%20.png?raw=true 
 Link yang dituju: https://www.instagram.com/isyanzzz_/ 
 
 3.	Lagu kebanggaan veterna 
