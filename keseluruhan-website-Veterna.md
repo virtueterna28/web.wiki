@@ -60,8 +60,11 @@ Ucapan terima kasih yang sama juga saya tujukan kepada seluruh teman-teman Angka
 Kami menyadari website ini masih jauh dari kata sempurna. Oleh karena itu, kami sangat terbuka terhadap setiap masukan agar platform ini dapat terus berkembang dan memberikan manfaat yang lebih luas.
 Semoga Allah SWT mencatat ikhtiar kecil kita ini sebagai amal jariyah yang membawa keberkahan.
 Nasrun minallah wa fathun qariib. Wassalamu’alaikum Warahmatullahi Wabarakatuh.
+
 Foto ketua angkatan ukuran 1.1: https://i.ibb.co.com/3mxKpf4b/wdwdwdwd.png 
 Gambar tersebut dilengkapi tulisan di bawahnya yaitu: Abhipraya Damas Okta Ardana
+
+
 6. Hallof fame
 -	Akh. 
 Foto ukuran 1.1 : 
@@ -172,32 +175,33 @@ deskripsi: \
 3.	baju kelas
 a.	Kelas engginering
 gambar diletakan di kanan dan kiri dan ditengah adalah tulisan nama kelas dan deskripsi nya
-gambar ukuran 3.4 di kanan : https://i.ibb.co.com/wrbXSGSX/VETERNA-ENGINEERING-Ar-Rohmah-Putra-SHS-Engineering-Major-class-uniforma-class-of-young-minds-le-1.jpg
-gambar ukuran 3.4 di Kiri : https://i.ibb.co.com/zVvP7T4R/VETERNA-ENGINEERING-Ar-Rohmah-Putra-SHS-Engineering-Major-class-uniforma-class-of-young-minds-le.jpg
+gambar ukuran 3.4 di kanan : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/outfit/Baju%20ENGINEERING%20utama.jpg?raw=true
+gambar ukuran 3.4 di Kiri : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/outfit/baju%20%20ENGINEERING.jpg?raw=true
 deskripsi: sebuah kelas berisi pikiran-pikiran muda yang belajar untuk melihat melampaui hal yang tampak jelas, mempertanyakan apa yang sudah ada, dan mengubah ide menjadi sesuatu yang berhasil.
 Melalui perhitungan, eksperimen, kegagalan, dan upaya yang tak terhitung jumlahnya, bab ini mengajarkan kita bahwa teknik bukan hanya tentang menemukan jawaban tetapi menemukan cara yang lebih baik untuk membangunnya. 
 b.	Kelas Agrobisnis
 gambar diletakan di kanan dan kiri dan ditengah adalah tulisan nama kelas dan deskripsi nya
-gambar ukuran 3.4 di kanan : https://i.ibb.co.com/CKQNt4Pm/VETERNA-AGROBISNIS-Ar-Rohmah-Putra-SHS-Agribusiness-Major-class-uniforma-class-of-young-minds-le-1.jpg
-gambar ukuran 3.4 di Kiri : https://i.ibb.co.com/3mcGsVR4/VETERNA-AGROBISNIS-Ar-Rohmah-Putra-SHS-Agribusiness-Major-class-uniforma-class-of-young-minds-le-1.jpg https://i.ibb.co.com/3mcGsVR4/VETERNA-AGROBISNIS-Ar-Rohmah-Putra-SHS-Agribusiness-Major-class-uniforma-class-of-young-minds-le-1.jpg
+gambar ukuran 3.4 di kanan : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/outfit/baju%20agrobisnis.jpg?raw=true
+gambar ukuran 3.4 di Kiri : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/outfit/Baju%20Agrobisnis%20utama.jpg?raw=true
 deskripsi: Sebuah kelas berisi anak-anak muda yang belajar melihat pertanian lebih dari sekadar ladang, di mana ide bertemu sumber daya, produksi bertemu peluang, dan setiap panen membawa kisahnya sendiri.
 Melalui pelajaran, eksperimen, dan segala sesuatu di antaranya, bab ini mengajarkan kita bahwa menumbuhkan sesuatu membutuhkan lebih dari sekadar kesabaran. Dibutuhkan visi, ketekunan, dan kemauan untuk memulai dari nol.
 c.	Kelas medical
 gambar diletakan di kanan dan kiri dan ditengah adalah tulisan nama kelas dan deskripsi nya
-gambar ukuran 3.4 di kanan : https://i.ibb.co.com/1GbBbfNK/VETERNA-MEDICALAr-Rohmah-Putra-SHS-Major-Class-Uniform-A-class-of-young-minds-learning-to-look-cl.jpg
-gambar ukuran 3.4 di Kiri : https://i.ibb.co.com/Y4bCHgcZ/VETERNA-MEDICALAr-Rohmah-Putra-SHS-Major-Class-Uniform-A-class-of-young-minds-learning-to-look-cl-1.jpg
+gambar ukuran 3.4 di kanan : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/outfit/Baju%20medical%20utama.jpg?raw=true
+
+gambar ukuran 3.4 di Kiri : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/outfit/Baju%20Medical.jpg?raw=true
 deskripsi: Sekelompok anak muda yang belajar untuk melihat lebih dekat, berpikir lebih dalam, dan memikul tanggung jawab atas sesuatu yang lebih besar dari diri mereka sendiri.
 Di antara hari-hari yang panjang, istilah-istilah yang asing, dan ambisi untuk suatu hari nanti merawat orang lain, seragam ini menjadi bagian dari proses, pengingat yang tenang tentang di mana perjalanan dimulai.
 d.	kelas kedinasan
 gambar diletakan di kanan dan kiri dan ditengah adalah tulisan nama kelas dan deskripsi nya
-gambar ukuran 3.4 di kanan : https://i.ibb.co.com/M55BCbnt/VETERNA-CIVIL-SERVICE-Ar-Rohmah-Putra-SHS-Civil-service-Major-class-uniforma-class-of-young-mind-1.jpg
-gambar ukuran 3.4 di Kiri : https://i.ibb.co.com/JRSnTgkP/VETERNA-CIVIL-SERVICE-Ar-Rohmah-Putra-SHS-Civil-service-Major-class-uniforma-class-of-young-mind.jpg
+gambar ukuran 3.4 di kanan : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/outfit/baju%20PTK%20utama.jpg?raw=true
+gambar ukuran 3.4 di Kiri : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/outfit/baju%20PTK.jpg?raw=true
 deskripsi: sekelompok anak muda yang belajar untuk menjunjung disiplin, bertanggung jawab, dan memikul beban yang menyertai pengabdian kepada sesama.
 Karakter yang berbeda, satu seragam, dan babak bersama yang mengajarkan kita lebih dari sekadar berdiri dalam formasi.
 e.	Kelas Humanities 
 gambar diletakan di kanan dan kiri dan ditengah adalah tulisan nama kelas dan deskripsi nya
-gambar ukuran 3.4 di kanan : https://i.ibb.co.com/pqg7Hc0/VETERNA-HUMANITIES-Ar-Rohmah-Putra-Humanities-SHS-Major-class-uniforma-class-of-critical-minds.jpg
-gambar ukuran 3.4 di Kiri : https://i.ibb.co.com/ksjhcqys/VETERNA-HUMANITIES-Ar-Rohmah-Putra-Humanities-SHS-Major-class-uniforma-class-of-critical-minds-1.jpg
+gambar ukuran 3.4 di kanan : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/outfit/Baju%20humanities.jpg?raw=true
+gambar ukuran 3.4 di Kiri : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/outfit/Baju%20Humanities%20utama.jpg?raw=true
 deskripsi: kelas yang terdiri dari pikiran kritis, jiwa yang ingin tahu, dan orang-orang yang belajar untuk melihat melampaui apa yang diberikan begitu saja.
 Beberapa bertanya, beberapa berdebat, beberapa mengamati, dan entah bagaimana, kami tumbuh melalui semua itu.
 D.	Story board
