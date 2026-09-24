@@ -257,23 +257,23 @@ E. leadership
 pada bagian header, harus sesuai dengan konsep home page
 1. organisasi
 -	GPH (Gerakan Pandu hidayatullah)
-Logo ukuran 1.1 : https://i.ibb.co.com/QsdhyLv/631525398-17873143623537190-2606139853809085870-n-1.jpg
+Logo ukuran 1.1 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/gph.png?raw=true
 Deskripsi : Organisasi ini merupakan wadah kepemimpinan santri di SMA Ar-Rohmah Putra yang bernaung di bawah Gerakan Pandu Hidayatullah. Kami berfungsi sebagai penggerak kedisiplinan, kreativitas, dan pengembangan potensi santri guna membentuk generasi Rabbani yang tangguh dan mandiri.
 Gambar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
 -	DKM (Takmir Baiturrohmah)
-Logo ukuran 1.1 : https://i.ibb.co.com/vxYLdqPD/logo-takmir-pake-tulisan-persegi.pn
+Logo ukuran 1.1 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/takmir%20logo.png?raw=true
 Deskripsi : Organisasi DKM Baiturrohmah merupakan Organisasi pemakmuran masjid dalam upaya, kegiatan, perbuatan meramaikan, dan menyemarakkan masjid Baiturrohmah dengan kegiatan keagamaan yang dapat membawa seseorang kepada Ridha dan Rahmat Allah SWT.
 Gambar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
 -	kopastra (komando pasukan sma ar-rohmah Pura)
-logo 1.1 : https://i.ibb.co.com/QsdhyLv/631525398-17873143623537190-2606139853809085870-n-1.jpg
+logo 1.1 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/kopastra.jpg?raw=true
 Deskripsi : denganjghjgjhgjhfjhhhhhhhhhffhfffgggggggggggggggggggggggggggggggggggggghgcg
 Gambar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
 -	boarschar avanti
-logoukuran 1.1: https://i.ibb.co.com/TBWbBLL7/459864121-1666428257536017-415972443501556034-n-1.jpg
+logo ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/Avanti.jpg?raw=true
 Deskripsi : denganjghjgjhgjhfjhhhhhhhhhffhfffgggggggggggggggggggggggggggggggggggggghgcg
 Gambar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
 -	Sarpala (santri pecinta alam)
-Logo ukuran 1.1: https://i.ibb.co.com/4ZFcQr27/logo-SARPALA-KAMUFISA-1.png
+Logo ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/sarpala.png?raw=true
 Deskripsi : denganjghjgjhgjhfjhhhhhhhhhffhfffgggggggggggggggggggggggggggggggggggggghgcg
 Gambar ukuran 16.9 : https://i.ibb.co.com/nNfQQHH5/Pencinta-Alam-1024x577.jpg
 
@@ -367,60 +367,66 @@ Deskripsi :
 3.Kader Veterna
 Sediakan kolom pencarian anggota
 -	Kader Veterna
--Nama :Muhammad Isyan Aryasatya 
-Tanggal lahir: 10- agustus 2000n 
-Moto hidup :keimana lebih utama dari pada lali
-foto ukuran 1.1: https://i.ibb.co.com/qLr93kW8/Foto-hijrah-Laki-laki.jpg
-Nama Instagram : @ isyanzzz_
-Link Instagram : https://www.instagram.com/isyanzzz_/
--Nama :Muhammad Isyan Aryasatya 
-Tanggal lahir: 10- agustus 2000
-Moto hidup :keimana lebih utama dari pada lali
-foto ukuran 1.1 : https://i.ibb.co.com/qLr93kW8/Foto-hijrah-Laki-laki.jpg
-Nama Instagram : @ isyanzzz_
-Link Instagram : https://www.instagram.com/isyanzzz_/
--Nama :Muhammad Isyan Aryasatya 
-Tanggal lahir: 10- agustus 2000
-Moto hidup :keimana lebih utama dari pada lali
-Foto : https://i.ibb.co.com/qLr93kW8/Foto-hijrah-Laki-laki.jpg
-Nama Instagram : @ isyanzzz_
-Link Instagram : https://www.instagram.com/isyanzzz_/
--Nama :Muhammad Isyan Aryasatya 
-Tanggal lahir: 10- agustus 2000
-Moto hidup :keimana lebih utama dari pada lali
-foto ukuran 1.1  : https://i.ibb.co.com/qLr93kW8/Foto-hijrah-Laki-laki.jpg
-Nama Instagram : @ isyanzzz_
-Link Instagram : https://www.instagram.com/isyanzzz_/
+-Nama : 
+Tanggal lahir: 
+Moto hidup : 
+foto ukuran 1.1: 
+Nama Instagram : 
+Link Instagram : 
+
+-Nama : 
+Tanggal lahir: 
+Moto hidup :
+foto ukuran 1.1 : 
+Nama Instagram : 
+Link Instagram : 
+
+-Nama : ABHIPRAYA DAMAS OKTA ARDANA
+Asal : Bojonegoro, Jawa Timur
+Tanggal lahir: 16/10/2008
+Moto hidup : Bertakwa, Disiplin, dan Inovatif dalam berkarya
+Foto : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Members/foto%20teman/WhatsApp%20Image%202025-12-23%20at%2009.47.38%20-%20Abhipraya%20Damas.jpeg?raw=true
+Nama Instagram : @rayfin_cruise
+Link Instagram : https://www.instagram.com/rayfin_cruise/ 
+
+-Nama : 
+Asal : 
+Tanggal lahir: 
+Moto hidup :
+foto ukuran 1.1  : 
+Nama Instagram : 
+Link Instagram : 
+
 6.	Ekstrakurikuler 
 -	Batminton
-Deskripsi : 
+Deskripsi : kegiatan tambahan di sekolah untuk melatih dan mengembangkan keterampilan bermain bulu tangkis serta menjaga kebugaran jasmani siswa.
 Gambar ukuran 16.9 : 
 -	Basket
-Deskripsi : 
+Deskripsi : Ekstrakurikuler basket adalah kegiatan di luar jam sekolah yang mewadahi minat, bakat, serta pengembangan keterampilan siswa dalam olahraga bola basket.
 Gambar ukuran 16.9 : 
 -	futsal
-Deskripsi : 
+Deskripsi : Ekstrakurikuler futsal adalah kegiatan sekolah di luar jam pelajaran utama yang mewadahi siswa untuk melatih keterampilan bermain olahraga bola indoor yang mirip sepak bola.
 Gambar ukuran 16.9 : 
 -	taekwondo 
-Deskripsi : 
+Deskripsi : Ekstrakurikuler taekwondo adalah kegiatan bela diri asal Korea yang melatih ketangkasan fisik, disiplin mental, dan pembentukan karakter siswa
 Gambar ukuran 16.9 :
 -	Tapak Suci
-Deskripsi : 
+Deskripsi : Ekstrakurikuler Tapak Suci adalah kegiatan sekolah untuk melatih seni bela diri pencak silat di bawah naungan organisasi Tapak Suci Putera Muhammadiyah.
 Gambar ukuran 16.9 : 
 -	Voli
-Deskripsi : 
+Deskripsi : kegiatan sekolah di luar jam pelajaran utama yang melatih keterampilan olahraga voli, kerja sama tim, dan pembentukan karakter.
 Gambar ukuran 16.9 : 
 -	Renang
-Deskripsi :
+Deskripsi :kegiatan di luar jam pelajaran sekolah yang melatih keterampilan berenang, menjaga kesehatan fisik, dan membangun rasa percaya diri di dalam air.
 Gambar ukuran 16.9 : 
 -	Multimedia
-Deskripsi : 
+Deskripsi : kegiatan tambahan di sekolah untuk melatih dan mengembangkan bakat siswa dalam bidang teknologi digital, desain, dan media visual.
 Gambar ukuran 16.9 : 
 -	coding
-Deskripsi : link  
+Deskripsi : Ekstrakurikuler coding adalah kegiatan tambahan di luar jam sekolah yang mengajarkan siswa cara menulis instruksi atau bahasa pemrograman untuk membuat game, animasi, website, atau aplikasi.
 Gambar ukuran 16.9 : 
 -	Keislaman
-Deskripsi : 
+Deskripsi : kegiatan di luar jam pelajaran sekolah untuk memperdalam ilmu agama, memperkuat iman, dan membentuk karakter Islami.
 Gambar ukuran 16.9 : 
 Gaya desain: bersih, minimalis, dan berjiwa muda. Gunakan palet warna khas yaitu (biru #233686) dengan animasi halus. Sertakan tombol-tombol ajakan bertindak (CTA) seperti  “Hubungi Kami” dan website tersebut disertakan referensi quran dan hadis yang sesuai dengan solidaritas dan pantang menyerah dalam menggapai impian
 Pada bagian footer sesuaikan dengan desain pada umumnya sebuah website
