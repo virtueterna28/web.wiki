@@ -265,7 +265,7 @@ terdapat tombol pelajari selengkapnya yang diarahkan ke link :
 Logo ukuran 1.1 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/takmir%20logo.png?raw=true
 Deskripsi : Organisasi DKM Baiturrohmah merupakan Organisasi pemakmuran masjid dalam upaya, kegiatan, perbuatan meramaikan, dan menyemarakkan masjid Baiturrohmah dengan kegiatan keagamaan yang dapat membawa seseorang kepada Ridha dan Rahmat Allah SWT.
 Gambar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
-terdapat tombol pelajari selengkapnya yang diarahkan ke link : 
+terdapat tombol pelajari selengkapnya yang diarahkan ke link : https://virtueterna28.github.io/DKM/ 
 -	kopastra (komando pasukan sma ar-rohmah Pura)
 logo 1.1 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/kopastra.jpg?raw=true
 Deskripsi : denganjghjgjhgjhfjhhhhhhhhhffhfffgggggggggggggggggggggggggggggggggggggghgcg
