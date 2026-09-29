@@ -45,7 +45,7 @@ Mohon maaf atas segala kesalahan dan kekhilafan selama kita bersama. Sukses sela
 Wabillahi taufiq wal hidayah, 
 Wassalamu’alaikum Warahmatullahi Wabarakatuh.
 
-Foto ketua angkatan ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/ammar.jpg?raw=true 
+Foto ketua angkatan ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/IMG-20260323-WA0007%20-%20Dzaky%20Ammar.jpg?raw=true
 Gambar tersebut dilengkapi tulisan di bawahnya yaitu: Muhammad Dzaky Ammar
 Gambar diletakkan di kiri dan deskripsi sambutan di kanan
 
