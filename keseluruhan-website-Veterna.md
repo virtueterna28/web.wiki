@@ -259,28 +259,29 @@ pada bagian header, harus sesuai dengan konsep home page
 -	GPH (Gerakan Pandu hidayatullah)
 Logo ukuran 1.1 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/gph.png?raw=true
 Deskripsi : Organisasi ini merupakan wadah kepemimpinan santri di SMA Ar-Rohmah Putra yang bernaung di bawah Gerakan Pandu Hidayatullah. Kami berfungsi sebagai penggerak kedisiplinan, kreativitas, dan pengembangan potensi santri guna membentuk generasi Rabbani yang tangguh dan mandiri.
-Gambar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
+Gambar ukuran 16.9 : https://github.com/virtueterna28/GPH/blob/main/gph.png?raw=true
 terdapat tombol pelajari selengkapnya yang diarahkan ke link : https://virtueterna28.github.io/GPH/
 -	DKM (Takmir Baiturrohmah)
 Logo ukuran 1.1 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/takmir%20logo.png?raw=true
 Deskripsi : Organisasi DKM Baiturrohmah merupakan Organisasi pemakmuran masjid dalam upaya, kegiatan, perbuatan meramaikan, dan menyemarakkan masjid Baiturrohmah dengan kegiatan keagamaan yang dapat membawa seseorang kepada Ridha dan Rahmat Allah SWT.
-Gambar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
+Gambar ukuran 16.9 : https://github.com/virtueterna28/DKM/blob/main/5.png?raw=true
 terdapat tombol pelajari selengkapnya yang diarahkan ke link : https://virtueterna28.github.io/DKM/ 
 -	kopastra (komando pasukan sma ar-rohmah Pura)
 logo 1.1 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/kopastra.jpg?raw=true
-Deskripsi : denganjghjgjhgjhfjhhhhhhhhhffhfffgggggggggggggggggggggggggggggggggggggghgcg
-Gambar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
+Deskripsi : Kopastra (komando pasukan SMA Ar-Rohmah Putra) adalah sebuah organisasi kepanduan yang menjadi wadah pengembangan karakter, keterampilan, dan kepemimpinan bagi generasi santri muda. Organisasi ini menyelenggarakan pendidikan nonformal di luar sekolah melalui kegiatan menarik, menantang, dan edukatif di alam terbuka.
+Gambar ukuran 16.9 : https://github.com/virtueterna28/kopastra/blob/main/mentahan%20foto/IMG-20250830-WA0047-scaled.jpeg?raw=true
+terdapat tombol pelajari selengkapnya yang diarahkan ke link : https://virtueterna28.github.io/kopastra/
+-	Sarpala (santri pecinta alam)
+Logo ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/sarpala.png?raw=true
+Deskripsi : 
+Gambar ukuran 16.9 : 
 terdapat tombol pelajari selengkapnya yang diarahkan ke link : 
 -	boarschar avanti
 logo ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/Avanti.jpg?raw=true
-Deskripsi : denganjghjgjhgjhfjhhhhhhhhhffhfffgggggggggggggggggggggggggggggggggggggghgcg
-Gambar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
+Deskripsi : 
+Gambar ukuran 16.9 : 
 terdapat tombol pelajari selengkapnya yang diarahkan ke link : 
--	Sarpala (santri pecinta alam)
-Logo ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/sarpala.png?raw=true
-Deskripsi : denganjghjgjhgjhfjhhhhhhhhhffhfffgggggggggggggggggggggggggggggggggggggghgcg
-Gambar ukuran 16.9 : https://i.ibb.co.com/nNfQQHH5/Pencinta-Alam-1024x577.jpg
-terdapat tombol pelajari selengkapnya yang diarahkan ke link : 
+
 
 2.	komunitas 
 -	yanber
