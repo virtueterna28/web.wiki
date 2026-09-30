@@ -260,7 +260,7 @@ pada bagian header, harus sesuai dengan konsep home page
 Logo ukuran 1.1 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/gph.png?raw=true
 Deskripsi : Organisasi ini merupakan wadah kepemimpinan santri di SMA Ar-Rohmah Putra yang bernaung di bawah Gerakan Pandu Hidayatullah. Kami berfungsi sebagai penggerak kedisiplinan, kreativitas, dan pengembangan potensi santri guna membentuk generasi Rabbani yang tangguh dan mandiri.
 Gambar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
-terdapat tombol pelajari selengkapnya yang diarahkan ke link : 
+terdapat tombol pelajari selengkapnya yang diarahkan ke link : https://virtueterna28.github.io/GPH/
 -	DKM (Takmir Baiturrohmah)
 Logo ukuran 1.1 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/takmir%20logo.png?raw=true
 Deskripsi : Organisasi DKM Baiturrohmah merupakan Organisasi pemakmuran masjid dalam upaya, kegiatan, perbuatan meramaikan, dan menyemarakkan masjid Baiturrohmah dengan kegiatan keagamaan yang dapat membawa seseorang kepada Ridha dan Rahmat Allah SWT.
