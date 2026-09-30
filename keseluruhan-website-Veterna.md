@@ -273,7 +273,7 @@ Gambar ukuran 16.9 : https://github.com/virtueterna28/kopastra/blob/main/mentaha
 terdapat tombol pelajari selengkapnya yang diarahkan ke link : https://virtueterna28.github.io/kopastra/
 -	Sarpala (santri pecinta alam)
 Logo ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/sarpala.png?raw=true
-Deskripsi : 
+Deskripsi : Sarpala Kamufisa (Santri Ar-Rohmah Pecinta Alam – Kader Mujahid Fisabilillah) adalah organisasi pecinta alam dari SMA Ar-Rohmah Putra yang sarat akan sejarah dan nilai perjuangan. 
 Gambar ukuran 16.9 : 
 terdapat tombol pelajari selengkapnya yang diarahkan ke link : 
 -	boarschar avanti
