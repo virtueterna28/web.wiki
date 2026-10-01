@@ -30,6 +30,7 @@ Maskot veterna tersebut mngambil refrenssi dari makna “virtu eterna” yang ke
 gambar maskot : https://i.ibb.co.com/qYLDsMps/XXVIII.png 
 Gambar tersebut dilengkapi tulisan di bawahnya yaitu: burung hantu putih
 Gambar diletakkan di kiri dan deskripsi di kanan
+di bawah nya diberi tombo dengan judul 3D Model View dengan menuju link berikut: 
 
 4.	Sambutan ketua angkatan: 
 Assalamu’alaikum Warahmatullahi Wabarakatuh,
@@ -63,6 +64,7 @@ Nasrun minallah wa fathun qariib. Wassalamu’alaikum Warahmatullahi Wabarakatuh
 
 Foto ketua angkatan ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/damas.jpeg?raw=true 
 Gambar tersebut dilengkapi tulisan di bawahnya yaitu: Abhipraya Damas Okta Ardana
+dibawah dari foto dan tulisan tersebut di berikan tombol dengan nama "biodata web developer" menuju link berikut :
 
 
 6. Hallof fame
@@ -135,8 +137,7 @@ Link yang dituju: https://virtueterna28.github.io/v-cloud/
 
 3.	Lagu kebanggaan veterna 
 ukuran 9.16 besar
-https://i.ibb.co.com/LzkpPmxC/kop-surat-veterna-a4-1.jpg
-https://i.ibb.co.com/LzkpPmxC/kop-surat-veterna-a4-1.jpg
+
 
 C.	Outfit
 pada bagian header, harus sesuai dengan konsep home page 
@@ -208,54 +209,77 @@ D.	Story board
 pada bagian header, harus sesuai dengan konsep home page
 Dibuat bersusun mengikuti arah panah ke bawah dan menggunakan tata letak kanan gambar dan kiri judul deskripsi secara bergantian dengan menyertakan materi berikut
 1.	Mastasis
-Deskripsi : hiuiudeqiuuieqwbiuwqboiwqhiqwhiowqhdowqhduoqwdhdiuwqhs mlwqiodiqwodnoiqwdniqodjioqdoqidjjqideqdfqefefewfeefeqfewf.
-Foto : https://i.ibb.co.com/vCXMRKhv/MG-7463.jpg
-2.	yntkts
-Deskripsi : hiuiudeqiuuieqwbiuwqboiwqhiqwhiowqhdowqhduoqwdhdiuwqhs mlwqiodiqwodnoiqwdniqodjioqdoqidjjqideqdfqefefewfeefeqfewf
-Foto : https://i.ibb.co.com/vCXMRKhv/MG-7463.jpg
-3.	Mulyono
-Deskripsi : hiuiudeqiuuieqwbiuwqboiwqhiqwhiowqhdowqhduoqwdhdiuwqhs mlwqiodiqwodnoiqwdniqodjioqdoqidjjqideqdfqefefewfeefeqfewf
-Foto : https://i.ibb.co.com/vCXMRKhv/MG-7463.jpg
-4.	Mulyadi
-Deskripsi : hiuiudeqiuuieqwbiuwqboiwqhiqwhiowqhdowqhduoqwdhdiuwqhs mlwqiodiqwodnoiqwdniqodjioqdoqidjjqideqdfqefefewfeefeqfewf
-Foto : https://i.ibb.co.com/vCXMRKhv/MG-7463.jpg
-5.	Makannasi lkan
-Deskripsi : Disediakan sebuah kolom untuk menuju ke sebuah link  dengan kata sandi: kesayanganbungakecil.
-Foto : https://i.ibb.co.com/vCXMRKhv/MG-7463.jpg
-6.	Kalimattan api pa
-Deskripsi : hiuiudeqiuuieqwbiuwqboiwqhiqwhiowqhdowqhduoqwdhdiuwqhs mlwqiodiqwodnoiqwdniqodjioqdoqidjjqideqdfqefefewfeefeqfewf.
-Foto : https://i.ibb.co.com/vCXMRKhv/MG-7463.jpg
-7.	Malang panas
-Deskripsi: hiuiudeqiuuieqwbiuwqboiwqhiqwhiowqhdowqhduoqwdhdiuwqhs mlwqiodiqwodnoiqwdniqodjioqdoqidjjqideqdfqefefewfeefeqfewf
-Foto : https://i.ibb.co.com/vCXMRKhv/MG-7463.jpg
-8.	Molen kepannham
-Deskripsi : hiuiudeqiuuieqwbiuwqboiwqhiqwhiowqhdowqhduoqwdhdiuwqhs mlwqiodiqwodnoiqwdniqodjioqdoqidjjqideqdfqefefewfeefeqfewf.
-Foto : https://i.ibb.co.com/vCXMRKhv/MG-7463.jpg
-9.	Sante tanteo
-Deskripsi : hiuiudeqiuuieqwbiuwqboiwqhiqwhiowqhdowqhduoqwdhdiuwqhs mlwqiodiqwodnoiqwdniqodjioqdoqidjjqideqdfqefefewfeefeqfewf.
-Foto : https://i.ibb.co.com/vCXMRKhv/MG-7463.jpg
-10.	Mlopolijunn
-Deskripsi : hiuiudeqiuuieqwbiuwqboiwqhiqwhiowqhdowqhduoqwdhdiuwqhs mlwqiodiqwodnoiqwdniqodjioqdoqidjjqideqdfqefefewfeefeqfewf.
-Foto : https://i.ibb.co.com/vCXMRKhv/MG-7463.jpg
-11.	mkmkmk
-Deskripsi : hiuiudeqiuuieqwbiuwqboiwqhiqwhiowqhdowqhduoqwdhdiuwqhs mlwqiodiqwodnoiqwdniqodjioqdoqidjjqideqdfqefefewfeefeqfewf.
-Foto : https://i.ibb.co.com/vCXMRKhv/MG-7463.jpg
-12.	Mamkm
-Deskripsi : hiuiudeqiuuieqwbiuwqboiwqhiqwhiowqhdowqhduoqwdhdiuwqhs mlwqiodiqwodnoiqwdniqodjioqdoqidjjqideqdfqefefewfeefeqfewf.
-Foto : https://i.ibb.co.com/vCXMRKhv/MG-7463.jpg
-13.	Maskkijiff
-Deskripsi : hiuiudeqiuuieqwbiuwqboiwqhiqwhiowqhdowqhduoqwdhdiuwqhs mlwqiodiqwodnoiqwdniqodjioqdoqidjjqideqdfqefefewfeefeqfewf.
-Foto : https://i.ibb.co.com/vCXMRKhv/MG-7463.jpg
-14.	Massfewgrg
-Deskripsi : hiuiudeqiuuieqwbiuwqboiwqhiqwhiowqhdowqhduoqwdhdiuwqhs mlwqiodiqwodnoiqwdniqodjioqdoqidjjqideqdfqefefewfeefeqfewf.
-Foto : https://i.ibb.co.com/vCXMRKhv/MG-7463.jpg
-15.	wisuda
-Deskripsi : hiuiudeqiuuieqwbiuwqboiwqhiqwhiowqhdowqhduoqwdhdiuwqhs mlwqiodiqwodnoiqwdniqodjioqdoqidjjqideqdfqefefewfeefeqfewf.
-Foto : https://i.ibb.co.com/vCXMRKhv/MG-7463.jpg
+Deskripsi : inilah momen pertama kita saling mengenal, bercengkrama, dan membentuk persahabatan awal dengan mengikuti segala kegiatan mastasis yang seru dan menyenangkan
+Foto : 
+2.	LKBB Boarschar 28
+Deskripsi : Lomba Keterampilan Baris-Berbaris (LKBB) yang menjadi salah satu ajang pembuktian kedisiplinan, kekompakan, dan ketangkasan fisik serta mental santri angkatan Veterna (Boarschar 28) dalam menampilkan variasi dan formasi PBB terbaik.
+Foto : 
+3.	Fanfest Boarschar 28 2024
+Deskripsi : Pergelaran seni teater megah tahunan yang di ikuti oleh angkatan Boarschar 28 pada tahun 2024. Dipimpin oleh Yanto, santri 28 di bina untuk menampilkan bakat, kreativitas, seni pertunjukan, dan kerja sama tim.
+Foto : 
+4.	Study Tour Universitas brawijaya 
+Deskripsi : Kegiatan kunjungan edukatif ke Universitas Brawijaya fakultas kedokteran untuk memberikan wawasan kampus, pengenalan fakultas, serta orientasi dunia perkuliahan bagi santri Veterna sebagai persiapan melangkah ke jenjang pendidikan tinggi.
+Foto : 
+5.	Jatim Park 1
+Deskripsi : Kegiatan rekreasi dan edukasi outdoor angkatan Veterna di Jatim Park 1 untuk menyegarkan pikiran, mempererat kebersamaan antar-santri, serta menikmati wahana hiburan dan sains setelah menjalani rutinitas pesantren.
+Foto : 
+6.	Bukber Veterna 2025
+Deskripsi : Momen buka puasa bersama seluruh santri angkatan Veterna di bulan Ramadan 2025. Acara ini menjadi wadah silaturahmi, memperkuat tali ukhuwah, dan berbagi kehangatan di tengah masa-masa perjuangan di pesantren.
+Foto : 
+7.	Pemilu GPH Veterna
+Deskripsi: Pesta demokrasi dari calon anggota Veterna untuk memilih ketua dan jajaran pengurus Generasi Penanggung Jawab (GPH), melatih jiwa kepemimpinan, tanggung jawab, serta tata cara berorganisasi yang syar'i dan demokratis.
+Foto : 
+8.	Fanfest Veterna 2026 awal
+Deskripsi : pagelaran Fanfest teater yang di sutradarai oleh arya yang membangun konsep drama musikal politik yang berjudul manusia setengah dewa yang menjadi drama terkeren dan ternewah di Ar-Rohmah Putra.
+Foto : 
+9.	Veter tour semarang jogja
+Deskripsi : Perjalanan wisata dan napak tilas kebersamaan khusus angkatan Veterna untuk mengeksplorasi destinasi menarik, menciptakan kenangan manis bersama teman seperjuangan sebelum memasuki masa-masa ujian akhir.
+Foto : 
+10.	Bulber veterna 2026
+Deskripsi : Acara buka puasa bersama angkatan Veterna di tahun 2026 yang penuh kehangatan dan rasa syukur, mempererat rasa kekeluargaan yang semakin solid menjelang akhir masa santri di Ar-Rohmah.
+Foto : 
+11.	shiru
+Deskripsi : adalah kegiatan rutin angkatan setiap 2 minggu sekali dengan berkumpul di lapangan futsal SMA  membentuk lingkaran untuk melakukan push up bersama yang bertujuan meningkatkan solidaritas angkatan.
+Foto : 
+12.	PDPH 
+Deskripsi : Praktik dakwah pandu hidayatullah (PDPH) yang dirancang untuk santri Veterna dengan keterampilan, kepemimpinan, serta kesiapan mental dalam mengabdi di masyarakat.
+Foto : 
+13.	TKA Veterna
+Deskripsi : Tes Kemampuan Akademik (TKA) / Try Out khusus angkatan Veterna sebagai bentuk pemetaan kemampuan akademik santri dalam menghadapi ujian sekolah, asesmen nasional, dan seleksi masuk perguruan tinggi.
+Foto : 
+14.	Fanfest 2026
+Deskripsi : Puncak pergelaran panggung gembira dan mahakarya terbesar angkatan Veterna pada tahun 2026. Menampilkan kolaborasi seni, tata panggung spektakuler, dan pertunjukan kolosal sebagai pembuktian kejayaan serta kenangan terindah angkatan.
+Foto : 
+15.	Veter tour surabaya
+Deskripsi : Perjalanan wisata dan napak tilas kebersamaan khusus angkatan Veterna untuk mengeksplorasi destinasi menarik, menciptakan kenangan manis bersama teman seperjuangan sebelum memasuki masa-masa ujian akhir.
+16.	Ujian Terbuka
+Deskripsi : Ujian komprehensif uji publik hafalan Al-Qur'an/hadis atau keilmuan syari'at di hadapan para penguji, pengasuh, dan orang tua santri sebagai bentuk pertanggungjawaban capaian akademik dan spiritual selama di pondok.
+Foto : 
+17.	Bukber Veterna 2027
+Deskripsi : Ajang buka puasa bersama angkatan Veterna di tahun 2027 yang menjadi momen reuni kebersamaan terakhir di akhir masa sekolah sebelum resmi dilantik menjadi alumni.
+Foto : 
+18.	Pengumuman SNBP
+Deskripsi : Momen krusial dan mendebarkan saat dibukanya hasil Seleksi Nasional Berdasarkan Prestasi (SNBP), di mana santri Veterna menyambut kelulusan masuk perguruan tinggi negeri impian dengan penuh doa dan rasa syukur.
+Foto : 
+19.	Pengumuman SNBT
+Deskripsi : Hari pengumuman Seleksi Nasional Berdasarkan Tes (SNBT) bagi santri Veterna yang telah berjuang keras dalam ujian UTBK, menjadi bukti ketangguhan perjuangan akademik santri Ar-Rohmah.
+Foto : 
+19.	wisuda
+Deskripsi : Prosesi kelulusan dan pelepasan resmi santri angkatan Veterna dari Pondok Pesantren Ar-Rohmah Putra Malang. Menjadi tanda purna tugas di pesantren sekaligus awal penugasan baru untuk mengabdi kepada agama, bangsa, dan masyarakat.
+Foto : 
 
 E. leadership
 pada bagian header, harus sesuai dengan konsep home page
-1. organisasi
+1. angkatan
+- penggerak angkatan 
+deskripsi : 
+Gambar ukuran 16.9 : 
+terdapat tombol pelajari selengkapnya yang diarahkan ke link :
+- Team Artistik & BTS
+deskripsi : 
+Gambar ukuran 16.9 : 
+terdapat tombol pelajari selengkapnya yang diarahkan ke link :
+2. organisasi
 -	GPH (Gerakan Pandu hidayatullah)
 Logo ukuran 1.1 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/gph.png?raw=true
 Deskripsi : Organisasi ini merupakan wadah kepemimpinan santri di SMA Ar-Rohmah Putra yang bernaung di bawah Gerakan Pandu Hidayatullah. Kami berfungsi sebagai penggerak kedisiplinan, kreativitas, dan pengembangan potensi santri guna membentuk generasi Rabbani yang tangguh dan mandiri.
@@ -268,7 +292,7 @@ Gambar ukuran 16.9 : https://github.com/virtueterna28/DKM/blob/main/5.png?raw=tr
 terdapat tombol pelajari selengkapnya yang diarahkan ke link : https://virtueterna28.github.io/DKM/ 
 -	kopastra (komando pasukan sma ar-rohmah Pura)
 logo 1.1 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/kopastra.jpg?raw=true
-Deskripsi : Kopastra (komando pasukan SMA Ar-Rohmah Putra) adalah sebuah organisasi kepanduan yang menjadi wadah pengembangan karakter, keterampilan, dan kepemimpinan bagi generasi santri muda. Organisasi ini menyelenggarakan pendidikan nonformal di luar sekolah melalui kegiatan menarik, menantang, dan edukatif di alam terbuka.
+Deskripsi : KOPASTRA adalah organisasi pramuka yang ada di SMA Ar-rohmah malang, kami adalah Dewan Ambalan KOPASTRA (Komando Pasukan Ar-Rohmah Putra) Pangkalan SMAS AR-ROHMAH PUTRA MALANG Gugus Depan 29.091 Kwaran Dau, Kwarcab Malang, Kwarda Jawa Timur. KOPASTRA merupakan Ambalan Penegak Putra yang berlandaskan iman, ilmu, dan amal, dengan semangat "SatyaKu Kudarmakan, Darmaku Kubaktikan". Siap menjadi generasi pemimpin yang berakhlak Qur'ani, tangguh, dan mengabdi untuk bangsa!
 Gambar ukuran 16.9 : https://github.com/virtueterna28/kopastra/blob/main/mentahan%20foto/IMG-20250830-WA0047-scaled.jpeg?raw=true
 terdapat tombol pelajari selengkapnya yang diarahkan ke link : https://virtueterna28.github.io/kopastra/
 -	Sarpala (santri pecinta alam)
@@ -278,29 +302,16 @@ Gambar ukuran 16.9 :
 terdapat tombol pelajari selengkapnya yang diarahkan ke link : https://virtueterna28.github.io/sarpala/
 -	boarschar avanti
 logo ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/Avanti.jpg?raw=true
-Deskripsi : 
+Deskripsi : Boarschar Avanti adalah organisi suporter SMA AR ROHMAH PUTRA. Boarschar Avanti dibentuk sebagai wadah bagi para santri untuk mendukung sekolah kebanggan diseluruh ajang kompetisi baik itu lomba futsal, basket, voli dll. Organisasi ini juga menjadi tempat untuk meningkatkan solidaritas seluruh santri dan tempat untuk mempererat tali silaturahmi. Boarschar Avanti merupakan bukti kesetiaan para santri dalam mendukung Ar rohmah.
 Gambar ukuran 16.9 : 
 terdapat tombol pelajari selengkapnya yang diarahkan ke link : 
 
 
-2.	komunitas 
+3.	komunitas 
 -	yanber
-Logo ukuran 1.1: https://i.ibb.co.com/vxYLdqPD/logo-takmir-pake-tulisan-persegi.png
-Deskripsi : denganjghjgjhgjhfjhhhhhhhhhffhfffgggggggggggggggggggggggggggggggggggggghgcg
-Gambar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
--	jmyk
-Logo ukuran 1.1: https://i.ibb.co.com/vxYLdqPD/logo-takmir-pake-tulisan-persegi.png
-Deskripsi : denganjghjgjhgjhfjhhhhhhhhhffhfffgggggggggggggggggggggggggggggggggggggghgcg
-Gambar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
--	jmyk
-Logo ukuran 1.1: https://i.ibb.co.com/vxYLdqPD/logo-takmir-pake-tulisan-persegi.png
-Deskripsi : denganjghjgjhgjhfjhhhhhhhhhffhfffgggggggggggggggggggggggggggggggggggggghgcg
-Gambar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
--	jmyk
-Logo ukuran 1.1: https://i.ibb.co.com/vxYLdqPD/logo-takmir-pake-tulisan-persegi.png
-Deskripsi : denganjghjgjhgjhfjhhhhhhhhhffhfffgggggggggggggggggggggggggggggggggggggghgcg
-Gambar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
-
+Logo ukuran 1.1: 
+Deskripsi : Yanber sebagai wadah anak-anak kreatif dan beremangat dalam mewujudkan karya.
+Gambar ukuran 16.9 : 
 
 F. 	Members
 pada bagian header, harus sesuai dengan konsep home page
@@ -329,46 +340,47 @@ Beberapa bertanya, beberapa berdebat, beberapa mengamati, dan entah bagaimana, k
 Gambar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
 3.	Kamar 
 -	B1 
-Deskripsi : 
+Deskripsi : salah satu kamar neraka yang diisi oleh wong penting dan biasa yang menjadi pembakar semangat santri veterna dalam menjaga solidaritas dan kekompakan santri Veterna
 Gambar ukuran 16.9 : 
 -	B2
-Deskripsi : 
+Deskripsi : kamar yang di isi oleh orang biasa dan suasana kamar yang terlihat suram seperti tidak ada kehidupan didalamnya.kamar ini sering kali sepi dan rame di waktu tertentu.
 Gambar ukuran 16.9 : 
 -	B3
-Deskripsi : 
+Deskripsi : salah satu Kamar yang rajin dan amat bersih, dan saling peduli satu sama lain dalam menempa kebaikan dan menjadi markas obrolan bapak bapak pada malam hari
 Gambar ukuran 16.9 : 
 -	B4
-Deskripsi : 
+Deskripsi : kamar paling sepi di antara kamar lainnya dan sering dijadikan tempat tidur oleh orang orang yang tidak suka keramaian. walaupun sepi, kamar ini di isi oleh orang orang pemberani dan pintar.
 Gambar ukuran 16.9 : 
 -	B5
-Deskripsi : 
+Deskripsi : Veterna kalo haus kemana sih? bukannya ke kran air minum malah ke b5, heran juga kok bisa b5 jadi sumber mata air veterna. kalau kalian gabut, langsung aja ke b5 soalnya penghuninya unik- unik, banyak player EBL terbaik, ada pemain basket terbaik se ar-rohmah, ada artis tiktok nyerepo, capibara, dan masih banyak lagi sampai bingung mau nulis apa. kamar b5 adalah tempat yg di penuhi oleh teman teman friendly soft spoken soleh ganteng asik calon penghuni surga kebanggan orang tua anjayy mabar
 Gambar ukuran 16.9 : 
 -	B6
-Deskripsi : 
+Deskripsi : kamar paling rame satu angkatan yang sering sering dijadikan tempat warnet dan tempat seru untukk mabar. seelain itu kamar ini memiliki liga bola sepak dan voli yang di isi oleh orang orang yang asik dan unik serta memiliki beberapa santri pitar dan cerdas.
 Gambar ukuran 16.9 : 
 -	B7
-Deskripsi : 
+Deskripsi : KAMAR YANG PALING SERING KACANYA PECAH YANG DI ISI OLEH HEWAN HEWAN GANAS DARI BERBAGAI MACAM DAERAH ORANG ORANG DISINI JIKA BANGUN PAGI TAK ADA YANG MENDAHULUI KARNA JIKA KATA ANAK ANAK KEDISIPLINAN JIKA MEREKA BERANGKAT SOLAT TAHAJUD PASTI SUDAH MELIHAT SEMUA ANAK B7 DI MASJID
 Gambar ukuran 16.9 : 
 -	B8
-Deskripsi: 
+Deskripsi: Kamar yang paling mudah diatur menurut saya dan tidak pernah Alpha sholat berjamaah kecuali pulang, izin, dan sakit, selain itu kamar ini sering dijadikan rest area oleh teman teman lainnya dan memiliki rasa kepedulian yang tinggi
+Gambar ukuran 16.9 : 
 4.	halaqoh 
 -	takhasus
-Deskripsi : 
+Deskripsi :  Target Hafalan 2 halaman
 Gambar ukuran 16.9 : 
 -	A
-Deskripsi : 
+Deskripsi : Target Hafalan 1 halaman
 Gambar ukuran 16.9 : 
 -	b1
-Deskripsi : 
+Deskripsi : Target Hafalan setengah halaman
 Gambar ukuran 16.9 : 
 -	B2
-Deskripsi : 
+Deskripsi : Target Hafalan setengah halaman
 Gambar ukuran 16.9 : 
 -	c1
-Deskripsi : 
+Deskripsi :  Target Hafalan setengah halaman
 Gambar ukuran 16.9 : 
 -	c2
-Deskripsi : 
+Deskripsi : Target Hafalan 4 baris
 
 3.Kader Veterna
 Sediakan kolom pencarian anggota
