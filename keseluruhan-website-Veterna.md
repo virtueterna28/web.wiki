@@ -49,6 +49,7 @@ Wassalamu’alaikum Warahmatullahi Wabarakatuh.
 Foto ketua angkatan ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/IMG-20260323-WA0007%20-%20Dzaky%20Ammar.jpg?raw=true
 Gambar tersebut dilengkapi tulisan di bawahnya yaitu: Muhammad Dzaky Ammar
 Gambar diletakkan di kiri dan deskripsi sambutan di kanan
+bawah dari sambutan tersebut diberikan Nama Instagram : @ dzakmarr Link Instagram : https://www.instagram.com/dzakmarr/
 
 5.	sambutan Koordinator Website
 Assalamu’alaikum Warahmatullahi Wabarakatuh.
@@ -65,7 +66,7 @@ Nasrun minallah wa fathun qariib. Wassalamu’alaikum Warahmatullahi Wabarakatuh
 Foto ketua angkatan ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/damas.jpeg?raw=true 
 Gambar tersebut dilengkapi tulisan di bawahnya yaitu: Abhipraya Damas Okta Ardana
 dibawah dari foto dan tulisan tersebut di berikan tombol dengan nama "biodata web developer" menuju link berikut :
-
+bawah dari sambutan tersebut diberikan Nama Instagram : @rayfin_cruise Link Instagram : https://www.instagram.com/rayfin_cruise/
 
 6. Hallof fame
 -	Akh. 
