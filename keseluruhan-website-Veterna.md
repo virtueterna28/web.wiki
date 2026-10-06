@@ -318,7 +318,9 @@ F. 	Members
 pada bagian header, harus sesuai dengan konsep home page
 1.	Sebaran kader veterna 
 Gambar ukuran 16.9 : 
-2.  Kelas 
+2.Kader Veterna
+
+3.  Kelas 
 -	Kelas Engginerring 
 Deskripsi : sebuah kelas berisi pikiran-pikiran muda yang belajar untuk melihat melampaui hal yang tampak jelas, mempertanyakan apa yang sudah ada, dan mengubah ide menjadi sesuatu yang berhasil.
 Melalui perhitungan, eksperimen, kegagalan, dan upaya yang tak terhitung jumlahnya, bab ini mengajarkan kita bahwa teknik bukan hanya tentang menemukan jawaban tetapi menemukan cara yang lebih baik untuk membangunnya.
@@ -339,7 +341,7 @@ Gambar ukuran 16.9 :
 Deskripsi : kelas yang terdiri dari pikiran kritis, jiwa yang ingin tahu, dan orang-orang yang belajar untuk melihat melampaui apa yang diberikan begitu saja.
 Beberapa bertanya, beberapa berdebat, beberapa mengamati, dan entah bagaimana, kami tumbuh melalui semua itu.
 Gambar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
-3.	Kamar 
+4.	Kamar 
 -	B1 
 Deskripsi : salah satu kamar neraka yang diisi oleh wong penting dan biasa yang menjadi pembakar semangat santri veterna dalam menjaga solidaritas dan kekompakan santri Veterna
 Gambar ukuran 16.9 : 
@@ -364,7 +366,7 @@ Gambar ukuran 16.9 :
 -	B8
 Deskripsi: Kamar yang paling mudah diatur menurut saya dan tidak pernah Alpha sholat berjamaah kecuali pulang, izin, dan sakit, selain itu kamar ini sering dijadikan rest area oleh teman teman lainnya dan memiliki rasa kepedulian yang tinggi
 Gambar ukuran 16.9 : 
-4.	halaqoh 
+5.	halaqoh 
 -	takhasus
 Deskripsi :  Target Hafalan 2 halaman
 Gambar ukuran 16.9 : 
@@ -382,39 +384,6 @@ Deskripsi :  Target Hafalan setengah halaman
 Gambar ukuran 16.9 : 
 -	c2
 Deskripsi : Target Hafalan 4 baris
-
-3.Kader Veterna
-Sediakan kolom pencarian anggota
--	Kader Veterna
--Nama : 
-Tanggal lahir: 
-Moto hidup : 
-foto ukuran 1.1: 
-Nama Instagram : 
-Link Instagram : 
-
--Nama : 
-Tanggal lahir: 
-Moto hidup :
-foto ukuran 1.1 : 
-Nama Instagram : 
-Link Instagram : 
-
--Nama : ABHIPRAYA DAMAS OKTA ARDANA
-Asal : Bojonegoro, Jawa Timur
-Tanggal lahir: 16/10/2008
-Moto hidup : Bertakwa, Disiplin, dan Inovatif dalam berkarya
-Foto : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Members/foto%20teman/WhatsApp%20Image%202025-12-23%20at%2009.47.38%20-%20Abhipraya%20Damas.jpeg?raw=true
-Nama Instagram : @rayfin_cruise
-Link Instagram : https://www.instagram.com/rayfin_cruise/ 
-
--Nama : 
-Asal : 
-Tanggal lahir: 
-Moto hidup :
-foto ukuran 1.1  : 
-Nama Instagram : 
-Link Instagram : 
 
 6.	Ekstrakurikuler 
 -	Batminton
