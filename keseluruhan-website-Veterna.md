@@ -65,7 +65,7 @@ Nasrun minallah wa fathun qariib. Wassalamu’alaikum Warahmatullahi Wabarakatuh
 
 Foto ketua angkatan ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/damas.jpeg?raw=true 
 Gambar tersebut dilengkapi tulisan di bawahnya yaitu: Abhipraya Damas Okta Ardana
-dibawah dari foto dan tulisan tersebut di berikan tombol dengan nama "biodata web developer" menuju link berikut :
+dibawah dari foto dan tulisan tersebut di berikan tombol dengan nama "biodata web developer" menuju link berikut https://virtueterna28.github.io/developerwebveterna/
 bawah dari sambutan tersebut diberikan Nama Instagram : @rayfin_cruise Link Instagram : https://www.instagram.com/rayfin_cruise/
 
 6. Hallof fame
