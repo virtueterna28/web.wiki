@@ -317,7 +317,7 @@ pada bagian header, harus sesuai dengan konsep home page
 Gambar ukuran 16.9 : https://raw.githubusercontent.com/virtueterna28/web/refs/heads/main/mentahan%20aset%20web/Beranda/coban%20talun%20veterna.png
 2.Kader Veterna
 disediakan deskripsi singkat di kiri dengan gambar seluruh anggota veterna di kanan
-link menuju web keanggotaan:
+link menuju web keanggotaan: https://virtueterna28.github.io/anggota/
 gambar seluruh anggota veterna di kanan : https://raw.githubusercontent.com/virtueterna28/web/refs/heads/main/mentahan%20aset%20web/Beranda/coban%20talun%20veterna.png
 
 3.  Kelas 
