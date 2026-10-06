@@ -136,9 +136,6 @@ Disediakan sebuah kolom untuk menuju ke sebuah link pada kolom yang disediakan. 
 Gambar ukuran 16.9 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/gallery/foto%20perwakilan%20kelas%20.png?raw=true 
 Link yang dituju: https://virtueterna28.github.io/v-cloud/
 
-3.	Lagu kebanggaan veterna 
-ukuran 9.16 besar
-
 
 C.	Outfit
 pada bagian header, harus sesuai dengan konsep home page 
@@ -211,7 +208,7 @@ pada bagian header, harus sesuai dengan konsep home page
 Dibuat bersusun mengikuti arah panah ke bawah dan menggunakan tata letak kanan gambar dan kiri judul deskripsi secara bergantian dengan menyertakan materi berikut
 1.	Mastasis
 Deskripsi : inilah momen pertama kita saling mengenal, bercengkrama, dan membentuk persahabatan awal dengan mengikuti segala kegiatan mastasis yang seru dan menyenangkan
-Foto : 
+Foto : https://raw.githubusercontent.com/virtueterna28/web/refs/heads/main/mentahan%20aset%20web/Beranda/coban%20talun%20veterna.png
 2.	LKBB Boarschar 28
 Deskripsi : Lomba Keterampilan Baris-Berbaris (LKBB) yang menjadi salah satu ajang pembuktian kedisiplinan, kekompakan, dan ketangkasan fisik serta mental santri angkatan Veterna (Boarschar 28) dalam menampilkan variasi dan formasi PBB terbaik.
 Foto : 
@@ -317,8 +314,11 @@ Gambar ukuran 16.9 :
 F. 	Members
 pada bagian header, harus sesuai dengan konsep home page
 1.	Sebaran kader veterna 
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://raw.githubusercontent.com/virtueterna28/web/refs/heads/main/mentahan%20aset%20web/Beranda/coban%20talun%20veterna.png
 2.Kader Veterna
+disediakan deskripsi singkat di kiri dengan gambar seluruh anggota veterna di kanan
+link menuju web keanggotaan:
+gambar seluruh anggota veterna di kanan : https://raw.githubusercontent.com/virtueterna28/web/refs/heads/main/mentahan%20aset%20web/Beranda/coban%20talun%20veterna.png
 
 3.  Kelas 
 -	Kelas Engginerring 
