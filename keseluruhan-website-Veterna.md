@@ -279,9 +279,9 @@ Gambar ukuran 16.9 :
 terdapat tombol pelajari selengkapnya yang diarahkan ke link :
 2. organisasi
 -	GPH (Gerakan Pandu hidayatullah)
-Logo ukuran 1.1 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/gph.png?raw=true
+Logo ukuran 1.1 : https://github.com/virtueterna28/GPH/blob/main/gph.png?raw=true
 Deskripsi : Organisasi ini merupakan wadah kepemimpinan santri di SMA Ar-Rohmah Putra yang bernaung di bawah Gerakan Pandu Hidayatullah. Kami berfungsi sebagai penggerak kedisiplinan, kreativitas, dan pengembangan potensi santri guna membentuk generasi Rabbani yang tangguh dan mandiri.
-Gambar ukuran 16.9 : https://github.com/virtueterna28/GPH/blob/main/gph.png?raw=true
+Gambar ukuran 16.9 : https://raw.githubusercontent.com/virtueterna28/GPH/refs/heads/main/foto/DSC04162.jpg
 terdapat tombol pelajari selengkapnya yang diarahkan ke link : https://virtueterna28.github.io/GPH/
 -	DKM (Takmir Baiturrohmah)
 Logo ukuran 1.1 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/takmir%20logo.png?raw=true
@@ -294,15 +294,15 @@ Deskripsi : KOPASTRA adalah organisasi pramuka yang ada di SMA Ar-rohmah malang,
 Gambar ukuran 16.9 : https://github.com/virtueterna28/kopastra/blob/main/mentahan%20foto/IMG-20250830-WA0047-scaled.jpeg?raw=true
 terdapat tombol pelajari selengkapnya yang diarahkan ke link : https://virtueterna28.github.io/kopastra/
 -	Sarpala (santri pecinta alam)
-Logo ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/sarpala.png?raw=true
+Logo ukuran 1.1: https://github.com/virtueterna28/sarpala/blob/main/background_removed.png?raw=true'
 Deskripsi : Sarpala Kamufisa (Santri Ar-Rohmah Pecinta Alam – Kader Mujahid Fisabilillah) adalah organisasi pecinta alam dari SMA Ar-Rohmah Putra yang sarat akan sejarah dan nilai perjuangan. 
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://github.com/virtueterna28/sarpala/blob/main/Pencinta-Alam-1024x577.jpeg?raw=true
 terdapat tombol pelajari selengkapnya yang diarahkan ke link : https://virtueterna28.github.io/sarpala/
 -	boarschar avanti
 logo ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/leadership/Organisasi/Avanti.jpg?raw=true
 Deskripsi : Boarschar Avanti adalah organisi suporter SMA AR ROHMAH PUTRA. Boarschar Avanti dibentuk sebagai wadah bagi para santri untuk mendukung sekolah kebanggan diseluruh ajang kompetisi baik itu lomba futsal, basket, voli dll. Organisasi ini juga menjadi tempat untuk meningkatkan solidaritas seluruh santri dan tempat untuk mempererat tali silaturahmi. Boarschar Avanti merupakan bukti kesetiaan para santri dalam mendukung Ar rohmah.
-Gambar ukuran 16.9 : 
-terdapat tombol pelajari selengkapnya yang diarahkan ke link : 
+Gambar ukuran 16.9 : https://github.com/virtueterna28/avanti/blob/main/foto/IMG_2650.jpg?raw=true
+terdapat tombol pelajari selengkapnya yang diarahkan ke link : https://virtueterna28.github.io/avanti/
 
 
 3.	komunitas 
