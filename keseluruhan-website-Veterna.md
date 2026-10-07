@@ -10,7 +10,7 @@ https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/cob
 logo angkatan dengan ini : 
 https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/logo%20veterna%20(1).png?raw=true
 Tampilkan bagian-bagian berikut di halaman utama:
-
+buat per tab
 
 A.	Beranda 
 1.	Profil Veterna
