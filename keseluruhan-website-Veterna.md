@@ -131,7 +131,7 @@ Foto:
 foto terbebut berjumlah 50 foto yang diacak dengan berbagi ukuran seperti 16.9, 1.1 dan 9.16
 
 
-2.	Only members
+2.	Only Vens
 Disediakan sebuah kolom untuk menuju ke sebuah link pada kolom yang disediakan. Kolom tersebut menyediakan tombol lanjutkan dan gambar di sebelah kanan.
 Gambar ukuran 16.9 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/gallery/foto%20perwakilan%20kelas%20.png?raw=true 
 Link yang dituju: https://virtueterna28.github.io/v-cloud/
@@ -209,62 +209,82 @@ Dibuat bersusun mengikuti arah panah ke bawah dan menggunakan tata letak kanan g
 1.	Mastasis
 Deskripsi : inilah momen pertama kita saling mengenal, bercengkrama, dan membentuk persahabatan awal dengan mengikuti segala kegiatan mastasis yang seru dan menyenangkan
 Foto : https://raw.githubusercontent.com/virtueterna28/web/refs/heads/main/mentahan%20aset%20web/Beranda/coban%20talun%20veterna.png
+link video ig 1 : https://www.instagram.com/p/C9wUmXQS7qG/?img_index=9
+Link Video ig 2 : https://www.instagram.com/p/C9zSZogyYHJ/?img_index=1
 2.	LKBB Boarschar 28
 Deskripsi : Lomba Keterampilan Baris-Berbaris (LKBB) yang menjadi salah satu ajang pembuktian kedisiplinan, kekompakan, dan ketangkasan fisik serta mental santri angkatan Veterna (Boarschar 28) dalam menampilkan variasi dan formasi PBB terbaik.
-Foto : 
+Foto : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Story%20board/Cuplikan%20layar%202026-10-07%20072728.png?raw=true
+link video youtube : https://www.youtube.com/watch?v=J4UHYh5JrQE
 3.	Fanfest Boarschar 28 2024
 Deskripsi : Pergelaran seni teater megah tahunan yang di ikuti oleh angkatan Boarschar 28 pada tahun 2024. Dipimpin oleh Yanto, santri 28 di bina untuk menampilkan bakat, kreativitas, seni pertunjukan, dan kerja sama tim.
 Foto : 
+link video youtube : https://www.instagram.com/p/DBO16bZSFpP/
 4.	Study Tour Universitas brawijaya 
 Deskripsi : Kegiatan kunjungan edukatif ke Universitas Brawijaya fakultas kedokteran untuk memberikan wawasan kampus, pengenalan fakultas, serta orientasi dunia perkuliahan bagi santri Veterna sebagai persiapan melangkah ke jenjang pendidikan tinggi.
-Foto : 
+Foto : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Story%20board/IMG_3368.jpg?raw=true 
+link video : 
 5.	Jatim Park 1
-Deskripsi : Kegiatan rekreasi dan edukasi outdoor angkatan Veterna di Jatim Park 1 untuk menyegarkan pikiran, mempererat kebersamaan antar-santri, serta menikmati wahana hiburan dan sains setelah menjalani rutinitas pesantren.
-Foto : 
+Deskripsi : Kegiatan rekreasi dan edukasi outdoor angkatan Veterna di Jatim Park 1 untuk menyegarkan pikiran, mempererat kebersamaan antar-santri, serta menikmati wahana hiburan dan sains setelah menjalani rutinitas pesantren dan studi kampus UB.
+Foto : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Story%20board/IMG_3579.jpg?raw=true
+link video : 
 6.	Bukber Veterna 2025
 Deskripsi : Momen buka puasa bersama seluruh santri angkatan Veterna di bulan Ramadan 2025. Acara ini menjadi wadah silaturahmi, memperkuat tali ukhuwah, dan berbagi kehangatan di tengah masa-masa perjuangan di pesantren.
 Foto : 
+link video : 
 7.	Pemilu GPH Veterna
 Deskripsi: Pesta demokrasi dari calon anggota Veterna untuk memilih ketua dan jajaran pengurus Generasi Penanggung Jawab (GPH), melatih jiwa kepemimpinan, tanggung jawab, serta tata cara berorganisasi yang syar'i dan demokratis.
 Foto : 
+link video ig : https://www.instagram.com/p/DQd_et7CTEZ/
 8.	Fanfest Veterna 2026 awal
 Deskripsi : pagelaran Fanfest teater yang di sutradarai oleh arya yang membangun konsep drama musikal politik yang berjudul manusia setengah dewa yang menjadi drama terkeren dan ternewah di Ar-Rohmah Putra.
-Foto : 
+Foto : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Story%20board/Screenshot_20260106-164429.jpg?raw=true
+link video youtube :https://www.youtube.com/watch?v=-SbIxd6Xfng
+
 9.	Veter tour semarang jogja
 Deskripsi : Perjalanan wisata dan napak tilas kebersamaan khusus angkatan Veterna untuk mengeksplorasi destinasi menarik, menciptakan kenangan manis bersama teman seperjuangan sebelum memasuki masa-masa ujian akhir.
 Foto : 
+link video ig : https://www.instagram.com/p/DVAuUSvD12y/
 10.	Bulber veterna 2026
 Deskripsi : Acara buka puasa bersama angkatan Veterna di tahun 2026 yang penuh kehangatan dan rasa syukur, mempererat rasa kekeluargaan yang semakin solid menjelang akhir masa santri di Ar-Rohmah.
 Foto : 
+link video : 
 11.	shiru
 Deskripsi : adalah kegiatan rutin angkatan setiap 2 minggu sekali dengan berkumpul di lapangan futsal SMA  membentuk lingkaran untuk melakukan push up bersama yang bertujuan meningkatkan solidaritas angkatan.
-Foto : 
+Foto : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Story%20board/IMG-20260215-WA0046.jpg?raw=true
 12.	PDPH 
 Deskripsi : Praktik dakwah pandu hidayatullah (PDPH) yang dirancang untuk santri Veterna dengan keterampilan, kepemimpinan, serta kesiapan mental dalam mengabdi di masyarakat.
 Foto : 
+link video : https://www.instagram.com/p/DYY8phIzEvP/
 13.	TKA Veterna
 Deskripsi : Tes Kemampuan Akademik (TKA) / Try Out khusus angkatan Veterna sebagai bentuk pemetaan kemampuan akademik santri dalam menghadapi ujian sekolah, asesmen nasional, dan seleksi masuk perguruan tinggi.
 Foto : 
+link video : 
 14.	Fanfest 2026
 Deskripsi : Puncak pergelaran panggung gembira dan mahakarya terbesar angkatan Veterna pada tahun 2026. Menampilkan kolaborasi seni, tata panggung spektakuler, dan pertunjukan kolosal sebagai pembuktian kejayaan serta kenangan terindah angkatan.
 Foto : 
+link video : 
 15.	Veter tour surabaya
 Deskripsi : Perjalanan wisata dan napak tilas kebersamaan khusus angkatan Veterna untuk mengeksplorasi destinasi menarik, menciptakan kenangan manis bersama teman seperjuangan sebelum memasuki masa-masa ujian akhir.
 16.	Ujian Terbuka
 Deskripsi : Ujian komprehensif uji publik hafalan Al-Qur'an/hadis atau keilmuan syari'at di hadapan para penguji, pengasuh, dan orang tua santri sebagai bentuk pertanggungjawaban capaian akademik dan spiritual selama di pondok.
 Foto : 
+link video : 
 17.	Bukber Veterna 2027
 Deskripsi : Ajang buka puasa bersama angkatan Veterna di tahun 2027 yang menjadi momen reuni kebersamaan terakhir di akhir masa sekolah sebelum resmi dilantik menjadi alumni.
 Foto : 
+link video : 
 18.	Pengumuman SNBP
 Deskripsi : Momen krusial dan mendebarkan saat dibukanya hasil Seleksi Nasional Berdasarkan Prestasi (SNBP), di mana santri Veterna menyambut kelulusan masuk perguruan tinggi negeri impian dengan penuh doa dan rasa syukur.
 Foto : 
+link video : 
 19.	Pengumuman SNBT
 Deskripsi : Hari pengumuman Seleksi Nasional Berdasarkan Tes (SNBT) bagi santri Veterna yang telah berjuang keras dalam ujian UTBK, menjadi bukti ketangguhan perjuangan akademik santri Ar-Rohmah.
 Foto : 
+link video : 
 19.	wisuda
 Deskripsi : Prosesi kelulusan dan pelepasan resmi santri angkatan Veterna dari Pondok Pesantren Ar-Rohmah Putra Malang. Menjadi tanda purna tugas di pesantren sekaligus awal penugasan baru untuk mengabdi kepada agama, bangsa, dan masyarakat.
 Foto : 
+link video : 
 
 E. leadership
 pada bagian header, harus sesuai dengan konsep home page
