@@ -69,42 +69,7 @@ dibawah dari foto dan tulisan tersebut di berikan tombol dengan nama "biodata we
 bawah dari sambutan tersebut diberikan Nama Instagram : @rayfin_cruise Link Instagram : https://www.instagram.com/rayfin_cruise/
 
 6. Hallof fame
--	Akh. 
-Foto ukuran 1.1 : 
-Deskripsi: sering memenangkan berbagi prestasi yang tidak di dudg duga dintaranya
-= juara 1 
-= juara 1 
-= juara 1 
--	Akh. 
-Foto ukuran 1.1: 
-Deskripsi: sering memenangkan berbagi prestasi yang tidak di dudg duga dintaranya
-= juara 
-= juara 
-= juara 
--	Akh. muhammad Isyan Aryastya
-Foto ukuran 1.1: https://i.ibb.co.com/fVRn2wqr/lal.png
-Deskripsi: sering memenangkan berbagi prestasi yang tidak di dudg duga dintaranya
-= juara 
-= juara 
-= juara 
--	Akh. 
-Foto ukuran 1.1: 
-Deskripsi: sering memenangkan berbagi prestasi yang tidak di dudg duga dintaranya
-= juara 
-= juara 
-= juara 
--	Akh. 
-Foto ukuran 1.1: 
-Deskripsi: sering memenangkan berbagi prestasi yang tidak di dudg duga dintaranya
-= juara 1 lomba tidur
-= juara 1 lomba angkat beban
-= juara 1 makan kerupuk 
--	Akh. 
-Foto ukuran 1.1: 
-Deskripsi: sering memenangkan berbagi prestasi yang tidak di dudg duga dintaranya
-= juara 
-= juara 
-= juara 
+lihat prstasi sntri melalui link berikut :https://www.msn.com/id-id?ocid=wispr&pc=u477&AR=2
 ]
 Tambahkan media sosial 
 Instagram
