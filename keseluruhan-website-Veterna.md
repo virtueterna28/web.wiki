@@ -125,6 +125,171 @@ pada bagian header, harus sesuai dengan konsep home page
 1.	Galery veterna 
 Disusun dengan foto acak tetapi rapi
 Foto:
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
 
 
 
@@ -244,10 +409,11 @@ link video youtube :https://www.youtube.com/watch?v=-SbIxd6Xfng
 Deskripsi : Perjalanan wisata dan napak tilas kebersamaan khusus angkatan Veterna untuk mengeksplorasi destinasi menarik, menciptakan kenangan manis bersama teman seperjuangan sebelum memasuki masa-masa ujian akhir.
 Foto : 
 link video ig : https://www.instagram.com/p/DVAuUSvD12y/
-10.	Bulber veterna 2026
+10.	ikhtikaf dan Bulber veterna 2026
 Deskripsi : Acara buka puasa bersama angkatan Veterna di tahun 2026 yang penuh kehangatan dan rasa syukur, mempererat rasa kekeluargaan yang semakin solid menjelang akhir masa santri di Ar-Rohmah.
 Foto : 
-link video : 
+link video 1 : https://www.instagram.com/p/DVWABzEj0x2/
+Link video 2 : 
 11.	shiru
 Deskripsi : adalah kegiatan rutin angkatan setiap 2 minggu sekali dengan berkumpul di lapangan futsal SMA  membentuk lingkaran untuk melakukan push up bersama yang bertujuan meningkatkan solidaritas angkatan.
 Foto : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Story%20board/IMG-20260215-WA0046.jpg?raw=true
