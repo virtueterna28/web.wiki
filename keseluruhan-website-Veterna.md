@@ -421,12 +421,12 @@ E. leadership
 pada bagian header, harus sesuai dengan konsep home page
 1. angkatan
 - penggerak angkatan 
-deskripsi : 
-Gambar ukuran 16.9 : 
-terdapat tombol pelajari selengkapnya yang diarahkan ke link :
+deskripsi : Team Penggerak Angkatan Veteran adalah jantung pergerakan, poros kepemimpinan, dan motor utama dalam merawat serta menguatkan solidaritas seluruh santri Angkatan Veterna.
+Gambar ukuran 16.9 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/coban%20talun%20veterna.png?raw=true
+terdapat tombol pelajari selengkapnya yang diarahkan ke link : https://virtueterna28.github.io/penggerak/
 - Team Artistik & BTS
-deskripsi : 
-Gambar ukuran 16.9 : 
+deskripsi : Team Artistik Team Artistik Angkatan Veterna adalah wadah kolaborasi, imajinasi, dan panggung eksekusi seni bagi para santri Veterna yang siap mengukir kenangan manis di penghujung masa santri. BTS (Behind The Scene) bukan sekadar rekaman di balik layar, melainkan saksi bisu dari setiap tetes keringat, tawa, perjuangan, dan kerja keras yang tidak terlihat di atas panggung utama.
+Gambar ukuran 16.9 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/coban%20talun%20veterna.png?raw=true
 terdapat tombol pelajari selengkapnya yang diarahkan ke link :
 2. organisasi
 -	GPH (Gerakan Pandu hidayatullah)
