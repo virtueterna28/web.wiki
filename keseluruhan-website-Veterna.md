@@ -372,11 +372,11 @@ Foto : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Stor
 link video : 
 6.	Bukber Veterna 2025
 Deskripsi : Momen buka puasa bersama seluruh santri angkatan Veterna di bulan Ramadan 2025. Acara ini menjadi wadah silaturahmi, memperkuat tali ukhuwah, dan berbagi kehangatan di tengah masa-masa perjuangan di pesantren.
-Foto : 
+Foto : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGuZEWUNFYyTnwQIz5LLV1jo4-R5boxHIN5ehCEo7DrA&s=10
 link video : 
 7.	Pemilu GPH Veterna
 Deskripsi: Pesta demokrasi dari calon anggota Veterna untuk memilih ketua dan jajaran pengurus Generasi Penanggung Jawab (GPH), melatih jiwa kepemimpinan, tanggung jawab, serta tata cara berorganisasi yang syar'i dan demokratis.
-Foto : 
+Foto : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGuZEWUNFYyTnwQIz5LLV1jo4-R5boxHIN5ehCEo7DrA&s=10
 link video ig : https://www.instagram.com/p/DQd_et7CTEZ/
 8.	Fanfest Veterna 2026 awal
 Deskripsi : pagelaran Fanfest teater yang di sutradarai oleh arya yang membangun konsep drama musikal politik yang berjudul manusia setengah dewa yang menjadi drama terkeren dan ternewah di Ar-Rohmah Putra.
@@ -385,7 +385,7 @@ link video youtube :https://www.youtube.com/watch?v=-SbIxd6Xfng
 
 9.	Veter tour semarang jogja
 Deskripsi : Perjalanan wisata dan napak tilas kebersamaan khusus angkatan Veterna untuk mengeksplorasi destinasi menarik, menciptakan kenangan manis bersama teman seperjuangan sebelum memasuki masa-masa ujian akhir.
-Foto : 
+Foto : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGuZEWUNFYyTnwQIz5LLV1jo4-R5boxHIN5ehCEo7DrA&s=10
 link video ig : https://www.instagram.com/p/DVAuUSvD12y/
 10.	ikhtikaf dan Bulber veterna 2026
 Deskripsi : Acara buka puasa bersama angkatan Veterna di tahun 2026 yang penuh kehangatan dan rasa syukur, mempererat rasa kekeluargaan yang semakin solid menjelang akhir masa santri di Ar-Rohmah.
@@ -397,37 +397,37 @@ Deskripsi : adalah kegiatan rutin angkatan setiap 2 minggu sekali dengan berkump
 Foto : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Story%20board/IMG-20260215-WA0046.jpg?raw=true
 12.	PDPH 
 Deskripsi : Praktik dakwah pandu hidayatullah (PDPH) yang dirancang untuk santri Veterna dengan keterampilan, kepemimpinan, serta kesiapan mental dalam mengabdi di masyarakat.
-Foto : 
+Foto : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGuZEWUNFYyTnwQIz5LLV1jo4-R5boxHIN5ehCEo7DrA&s=10
 link video : https://www.instagram.com/p/DYY8phIzEvP/
 13.	TKA Veterna
 Deskripsi : Tes Kemampuan Akademik (TKA) / Try Out khusus angkatan Veterna sebagai bentuk pemetaan kemampuan akademik santri dalam menghadapi ujian sekolah, asesmen nasional, dan seleksi masuk perguruan tinggi.
-Foto : 
+Foto : https://cdn-jpr.jawapos.com/images/16/2026/05/12/tka-smasmk-bukan-sekadar-ujian-tapi-tiket-menuju-masa-depan-nW37U.webp
 link video : 
 14.	Fanfest 2026
 Deskripsi : Puncak pergelaran panggung gembira dan mahakarya terbesar angkatan Veterna pada tahun 2026. Menampilkan kolaborasi seni, tata panggung spektakuler, dan pertunjukan kolosal sebagai pembuktian kejayaan serta kenangan terindah angkatan.
-Foto : 
+Foto : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn120w7FGVTr-ldTIt7qXIdP-G5GgffBVgijBQi_Ppaw&s=10
 link video : 
 15.	Veter tour surabaya
 Deskripsi : Perjalanan wisata dan napak tilas kebersamaan khusus angkatan Veterna untuk mengeksplorasi destinasi menarik, menciptakan kenangan manis bersama teman seperjuangan sebelum memasuki masa-masa ujian akhir.
 16.	Ujian Terbuka
 Deskripsi : Ujian komprehensif uji publik hafalan Al-Qur'an/hadis atau keilmuan syari'at di hadapan para penguji, pengasuh, dan orang tua santri sebagai bentuk pertanggungjawaban capaian akademik dan spiritual selama di pondok.
-Foto : 
+Foto : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd4YA61J-9Vu2EWJrNjiRhn7XQdKpY36A4QUheExMJMw&s=10
 link video : 
 17.	Bukber Veterna 2027
 Deskripsi : Ajang buka puasa bersama angkatan Veterna di tahun 2027 yang menjadi momen reuni kebersamaan terakhir di akhir masa sekolah sebelum resmi dilantik menjadi alumni.
-Foto : 
+Foto : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJGU5xq6JeAOG3jS7GCz8JY-ED1hXRCEwTRMiLaS674A&s=10
 link video : 
 18.	Pengumuman SNBP
 Deskripsi : Momen krusial dan mendebarkan saat dibukanya hasil Seleksi Nasional Berdasarkan Prestasi (SNBP), di mana santri Veterna menyambut kelulusan masuk perguruan tinggi negeri impian dengan penuh doa dan rasa syukur.
-Foto : 
+Foto : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTint908HJHFQ7QarVz8ihKQd2XFQe9UvspKL3XM5Nk5Q&s=10
 link video : 
 19.	Pengumuman SNBT
 Deskripsi : Hari pengumuman Seleksi Nasional Berdasarkan Tes (SNBT) bagi santri Veterna yang telah berjuang keras dalam ujian UTBK, menjadi bukti ketangguhan perjuangan akademik santri Ar-Rohmah.
-Foto : 
+Foto : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyIV7uqE1GjpX1SosD-fpnJE7gbx9jeTryZqm5oPTJvw&s=10
 link video : 
 19.	wisuda
 Deskripsi : Prosesi kelulusan dan pelepasan resmi santri angkatan Veterna dari Pondok Pesantren Ar-Rohmah Putra Malang. Menjadi tanda purna tugas di pesantren sekaligus awal penugasan baru untuk mengabdi kepada agama, bangsa, dan masyarakat.
-Foto : 
+Foto : https://www.shutterstock.com/image-vector/students-reading-books-graduation-cap-260nw-2618887645.jpg
 link video : 
 
 E. leadership
@@ -471,14 +471,14 @@ terdapat tombol pelajari selengkapnya yang diarahkan ke link : https://virtueter
 
 3.	komunitas 
 -	yanber
-Logo ukuran 1.1: 
+Logo ukuran 1.1: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1t0T_LDk8nhkJpIxXm3LnXuF_CV7mtACVNElea0lmug&s=10
 Deskripsi : Yanber sebagai wadah anak-anak kreatif dan beremangat dalam mewujudkan karya.
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHsJCBqIKKtS0M2SoMLWwuvDRbpOqeJz9_R4l1Z7qMcg&s=10
 
 F. 	Members
 pada bagian header, harus sesuai dengan konsep home page
 1.	Sebaran kader veterna 
-Gambar ukuran 16.9 : https://raw.githubusercontent.com/virtueterna28/web/refs/heads/main/mentahan%20aset%20web/Beranda/coban%20talun%20veterna.png
+Gambar ukuran 16.9 : https://media.istockphoto.com/id/1436907057/id/foto/peta-topografi-asia-tenggara-warna-render-3d-horisontal.jpg?s=612x612&w=0&k=20&c=ZH-aT0WgXcUvnPBQRxuSbGkBoY1Er8Aa1z8DR2WuSP8=
 2.Kader Veterna
 disediakan deskripsi singkat di kiri dengan gambar seluruh anggota veterna di kanan
 link menuju web keanggotaan: https://virtueterna28.github.io/anggota/
@@ -488,80 +488,81 @@ gambar seluruh anggota veterna di kanan : https://raw.githubusercontent.com/virt
 -	Kelas Engginerring 
 Deskripsi : sebuah kelas berisi pikiran-pikiran muda yang belajar untuk melihat melampaui hal yang tampak jelas, mempertanyakan apa yang sudah ada, dan mengubah ide menjadi sesuatu yang berhasil.
 Melalui perhitungan, eksperimen, kegagalan, dan upaya yang tak terhitung jumlahnya, bab ini mengajarkan kita bahwa teknik bukan hanya tentang menemukan jawaban tetapi menemukan cara yang lebih baik untuk membangunnya.
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh9CNkTicKOztEEtIfwd7YSV8k3Rsa6g7oLeR9fG3vkw&s=10
 -	Kelas Agrobisnis
 Deskripsi : sebuah kelas berisi anak-anak muda yang belajar melihat pertanian lebih dari sekadar ladang, di mana ide bertemu sumber daya, produksi bertemu peluang, dan setiap panen membawa kisahnya sendiri.
 Melalui pelajaran, eksperimen, dan segala sesuatu di antaranya, bab ini mengajarkan kita bahwa menumbuhkan sesuatu membutuhkan lebih dari sekadar kesabaran. Dibutuhkan visi, ketekunan, dan kemauan untuk memulai dari nol.
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxrlgvH4ck8Kcb45AOO21QP9Wv6_8QLwQhaJwMjEdBTQ&s=10
 -	Kelas kedinasan
 Deskripsi : sekelompok anak muda yang belajar untuk menjunjung disiplin, bertanggung jawab, dan memikul beban yang menyertai pengabdian kepada sesama.
 Karakter yang berbeda, satu seragam, dan babak bersama yang mengajarkan kita lebih dari sekadar berdiri dalam formasi.
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMohf7FsTglhH1FW4528bmiY5Bn169D9iG1ecr-T7JjQ&s=10
 -	Kelas Medical
 Deskripsi : Sekelompok anak muda yang belajar untuk melihat lebih dekat, berpikir lebih dalam, dan memikul tanggung jawab atas sesuatu yang lebih besar dari diri mereka sendiri.
 Di antara hari-hari yang panjang, istilah-istilah yang asing, dan ambisi untuk suatu hari nanti merawat orang lain, seragam ini menjadi bagian dari proses, pengingat yang tenang tentang di mana perjalanan dimulai.
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzNThai2HlgLeYGIFV_0mRApZsBlor8QHAVMzgpXopWQ&s=10
 -	Kelas Humanities
 Deskripsi : kelas yang terdiri dari pikiran kritis, jiwa yang ingin tahu, dan orang-orang yang belajar untuk melihat melampaui apa yang diberikan begitu saja.
 Beberapa bertanya, beberapa berdebat, beberapa mengamati, dan entah bagaimana, kami tumbuh melalui semua itu.
-Gambar ukuran 16.9 : https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0mvUhAvp_gFXWYfaZRUEtSgHJCytZ_2fSFbQwm2pvAA&s=10
 4.	Kamar 
 -	B1 
 Deskripsi : salah satu kamar neraka yang diisi oleh wong penting dan biasa yang menjadi pembakar semangat santri veterna dalam menjaga solidaritas dan kekompakan santri Veterna
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMf6w5ctt45eKiWUz4Bkj4k-XSqHqaPnxGmLs77U9MFA&s=10 
 -	B2
 Deskripsi : kamar yang di isi oleh orang biasa dan suasana kamar yang terlihat suram seperti tidak ada kehidupan didalamnya.kamar ini sering kali sepi dan rame di waktu tertentu.
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlk4krzKwWPDB2QxGrOUkmZYOREr_9wFzB84E8HiZ1QA&s=10
 -	B3
 Deskripsi : salah satu Kamar yang rajin dan amat bersih, dan saling peduli satu sama lain dalam menempa kebaikan dan menjadi markas obrolan bapak bapak pada malam hari
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZdS3Rstvpxg_B-MNFXvYS7H_ks9QNCs98Ou6t_Nm1dA&s=10
 -	B4
 Deskripsi : kamar paling sepi di antara kamar lainnya dan sering dijadikan tempat tidur oleh orang orang yang tidak suka keramaian. walaupun sepi, kamar ini di isi oleh orang orang pemberani dan pintar.
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0BuMWooSPpikv2ZCH5Gkx-hsQeudz-5pco3DbU_7yEQ&s=10
 -	B5
 Deskripsi : Veterna kalo haus kemana sih? bukannya ke kran air minum malah ke b5, heran juga kok bisa b5 jadi sumber mata air veterna. kalau kalian gabut, langsung aja ke b5 soalnya penghuninya unik- unik, banyak player EBL terbaik, ada pemain basket terbaik se ar-rohmah, ada artis tiktok nyerepo, capibara, dan masih banyak lagi sampai bingung mau nulis apa. kamar b5 adalah tempat yg di penuhi oleh teman teman friendly soft spoken soleh ganteng asik calon penghuni surga kebanggan orang tua anjayy mabar
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8IxSmv7qzUihjbMz2Ll5BSslwOn9gfaN6Cilysq9VTA&s=10
 -	B6
 Deskripsi : kamar paling rame satu angkatan yang sering sering dijadikan tempat warnet dan tempat seru untukk mabar. seelain itu kamar ini memiliki liga bola sepak dan voli yang di isi oleh orang orang yang asik dan unik serta memiliki beberapa santri pitar dan cerdas.
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsgl9gCV-HOQ9QdPgxZ8rfkIa4qGd6cXIm3ArCY-Rf5w&s=10
 -	B7
 Deskripsi : KAMAR YANG PALING SERING KACANYA PECAH YANG DI ISI OLEH HEWAN HEWAN GANAS DARI BERBAGAI MACAM DAERAH ORANG ORANG DISINI JIKA BANGUN PAGI TAK ADA YANG MENDAHULUI KARNA JIKA KATA ANAK ANAK KEDISIPLINAN JIKA MEREKA BERANGKAT SOLAT TAHAJUD PASTI SUDAH MELIHAT SEMUA ANAK B7 DI MASJID
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNBx8Xtl6NvL4N_y35UYyqk4-C4r3S3gjOaR1JwhYcxQ&s=10
 -	B8
 Deskripsi: Kamar yang paling mudah diatur menurut saya dan tidak pernah Alpha sholat berjamaah kecuali pulang, izin, dan sakit, selain itu kamar ini sering dijadikan rest area oleh teman teman lainnya dan memiliki rasa kepedulian yang tinggi
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2YufbDUeVChL85_LZN0_BsHqNWp_mBhav2EG3GrOclw&s
 5.	halaqoh 
 -	takhasus
 Deskripsi :  Target Hafalan 2 halaman
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Members/halaqoh/DSC09598%20(1).jpg?raw=true 
 -	A
 Deskripsi : Target Hafalan 1 halaman
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhRj0b-nVaeZz-3nx1YuEqtBI-y38ImJW2r9GJ7FTsHA&s=10
 -	b1
 Deskripsi : Target Hafalan setengah halaman
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJRo5u4WDDXvDEOidvJSccRL3gOcx59Mi5wExoHQibKg&s=10
 -	B2
 Deskripsi : Target Hafalan setengah halaman
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhbrRChuPlBr_2hMH1Ewp4X9nVWhSyDsc1A-QsOLLweQ&s=10
 -	c1
 Deskripsi :  Target Hafalan setengah halaman
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs14MFocdXhwgFQeP0fxru0VHH07PlejhD-ch_-TO9xw&s=10
 -	c2
 Deskripsi : Target Hafalan 4 baris
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlRVUb3BPrPXxvnKxpRtBzItTOz95RxEYbIhjltkTJjg&s=10
 
 6.	Ekstrakurikuler 
 -	Batminton
 Deskripsi : kegiatan tambahan di sekolah untuk melatih dan mengembangkan keterampilan bermain bulu tangkis serta menjaga kebugaran jasmani siswa.
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTsziNCEzWi8D1ib3CANUSdC6L87seaSRFEYvhLs01rQ&s=10 
 -	Basket
 Deskripsi : Ekstrakurikuler basket adalah kegiatan di luar jam sekolah yang mewadahi minat, bakat, serta pengembangan keterampilan siswa dalam olahraga bola basket.
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShtPooTr2gvl5eQeRYi3TI_9b1zzv0_zcrAaO5byo-bg&s=10
 -	futsal
 Deskripsi : Ekstrakurikuler futsal adalah kegiatan sekolah di luar jam pelajaran utama yang mewadahi siswa untuk melatih keterampilan bermain olahraga bola indoor yang mirip sepak bola.
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO3WvBepwOrdI03WKVxaiiNsoeUAJJzPV1c1cepwJwdw&s=10
 -	taekwondo 
 Deskripsi : Ekstrakurikuler taekwondo adalah kegiatan bela diri asal Korea yang melatih ketangkasan fisik, disiplin mental, dan pembentukan karakter siswa
-Gambar ukuran 16.9 :
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSszez0rIe63i8I0EIO0Vy6gXJReJVlpZJ_xtzdCfv76w&s=10
 -	Tapak Suci
 Deskripsi : Ekstrakurikuler Tapak Suci adalah kegiatan sekolah untuk melatih seni bela diri pencak silat di bawah naungan organisasi Tapak Suci Putera Muhammadiyah.
 Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB53s1tQRyNDWIZIiu0GLg3SqKUzxH3NeKSzBnF1hv1A&s=10
