@@ -21,7 +21,7 @@ Gambar diletakkan di kanan dan deskripsi di kiri
 
 2.	Logo Veterna 
 logo veterna tersebut mngambil refrenssi dari makna “virtu eterna” yang kebajikan yang abadi sehingga menjadikan angkatan yang solid dan kokoh terhadap menghadapi Logo resmi Partai Demokrat di Indonesia menampilkan bintang segitiga berwarna keemasan di dalam lingkaran biru yang sering dijuluki publik sebagai "lambang Mercy" karena kemiripannya.
-Gmabar logo veterna ukuran 16.9 : https://i.ibb.co.com/Kzsn6L9n/Untitled-design.jpg
+Gmabar logo veterna ukuran 16.9 : https://i.ibb.co.com/hRGTWGTG/wdwd.png
 Gambar tersebut dilengkapi tulisan di bawahnya yaitu: bintang biru
 Gambar diletakkan di kanan dan deskripsi di kiri
 
@@ -46,12 +46,12 @@ Mohon maaf atas segala kesalahan dan kekhilafan selama kita bersama. Sukses sela
 Wabillahi taufiq wal hidayah, 
 Wassalamu’alaikum Warahmatullahi Wabarakatuh.
 
-Foto Koordinator website angkatan ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/IMG-20260323-WA0007%20-%20Dzaky%20Ammar.jpg?raw=true
+Foto Ketua angkatan ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/IMG-20260323-WA0007%20-%20Dzaky%20Ammar.jpg?raw=true
 Gambar tersebut dilengkapi tulisan di bawahnya yaitu: Muhammad Dzaky Ammar
 Gambar diletakkan di kiri dan deskripsi sambutan di kanan
 bawah dari sambutan tersebut diberikan Nama Instagram : @ dzakmarr Link Instagram : https://www.instagram.com/dzakmarr/
 
-5.	sambutan Koordinator Website
+5.	sambutan Koordinator Website Veterna
 Assalamu’alaikum Warahmatullahi Wabarakatuh.
 Alhamdulillahirabbil ‘alamin, washalatu wasalamu ‘ala asyrafil anbiya’i wal mursalin, wa ‘ala alihi washabihi ajma’in. Amma ba'du.
 Yang kami hormati, Pimpinan Pondok Pesantren Ar-Rohmah Putra beserta jajaran asatidz yang senantiasa membimbing kami. Serta yang saya cintai dan banggakan, saudara-saudara seperjuangan, keluarga besar Angkatan Veterna.
@@ -63,13 +63,14 @@ Kami menyadari website ini masih jauh dari kata sempurna. Oleh karena itu, kami 
 Semoga Allah SWT mencatat ikhtiar kecil kita ini sebagai amal jariyah yang membawa keberkahan.
 Nasrun minallah wa fathun qariib. Wassalamu’alaikum Warahmatullahi Wabarakatuh.
 
-Foto ketua angkatan ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/damas.jpeg?raw=true 
+Foto Koordinator Website Veterna ukuran 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/damas.jpeg?raw=true 
 Gambar tersebut dilengkapi tulisan di bawahnya yaitu: Abhipraya Damas Okta Ardana
 dibawah dari foto dan tulisan tersebut di berikan tombol dengan nama "biodata web developer" menuju link berikut https://virtueterna28.github.io/developerwebveterna/
 bawah dari sambutan tersebut diberikan Nama Instagram : @rayfin_cruise Link Instagram : https://www.instagram.com/rayfin_cruise/
 
 6. Hallof fame
-lihat prstasi sntri melalui link berikut :https://www.msn.com/id-id?ocid=wispr&pc=u477&AR=2
+foto : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/coban%20talun%20veterna.png?raw=true
+lihat prestasi santri melalui link berikut :https://www.msn.com/id-id?ocid=wispr&pc=u477&AR=2
 ]
 Tambahkan media sosial 
 Instagram
@@ -119,6 +120,18 @@ Foto:
 Foto:
 
 Foto:
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
+Foto:
+
 Foto:
 
 Foto:
@@ -551,22 +564,22 @@ Deskripsi : Ekstrakurikuler taekwondo adalah kegiatan bela diri asal Korea yang 
 Gambar ukuran 16.9 :
 -	Tapak Suci
 Deskripsi : Ekstrakurikuler Tapak Suci adalah kegiatan sekolah untuk melatih seni bela diri pencak silat di bawah naungan organisasi Tapak Suci Putera Muhammadiyah.
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB53s1tQRyNDWIZIiu0GLg3SqKUzxH3NeKSzBnF1hv1A&s=10
 -	Voli
 Deskripsi : kegiatan sekolah di luar jam pelajaran utama yang melatih keterampilan olahraga voli, kerja sama tim, dan pembentukan karakter.
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVnCE83sKEYnWf2zur-AvwHUP5tlsNkJ4xajb7AQsuPQ&s=10
 -	Renang
 Deskripsi :kegiatan di luar jam pelajaran sekolah yang melatih keterampilan berenang, menjaga kesehatan fisik, dan membangun rasa percaya diri di dalam air.
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ_9PAHuugZ2bCfR6_UC3AOZUwN_VmvCpcvOo0thr7uw&s=10
 -	Multimedia
 Deskripsi : kegiatan tambahan di sekolah untuk melatih dan mengembangkan bakat siswa dalam bidang teknologi digital, desain, dan media visual.
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 :https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKZ9w2Kd6OvsFCXpp8Lp5Kg4_j2mKXaoWLVLJuV_HPdA&s=10 
 -	coding
 Deskripsi : Ekstrakurikuler coding adalah kegiatan tambahan di luar jam sekolah yang mengajarkan siswa cara menulis instruksi atau bahasa pemrograman untuk membuat game, animasi, website, atau aplikasi.
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA0yw6Hu74lO9DdflOWE8ftWqtlNWfFh_WQ_It7WBbZw&s=10
 -	Keislaman
 Deskripsi : kegiatan di luar jam pelajaran sekolah untuk memperdalam ilmu agama, memperkuat iman, dan membentuk karakter Islami.
-Gambar ukuran 16.9 : 
+Gambar ukuran 16.9 : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLnzUfur1fqeCFIi3-xFzlJFhtHEwSLKTvWHLOl3qPBQ&s=10
 Gaya desain: bersih, minimalis, dan berjiwa muda. Gunakan palet warna khas yaitu (biru #233686) dengan animasi halus. Sertakan tombol-tombol ajakan bertindak (CTA) seperti  “Hubungi Kami” dan website tersebut disertakan referensi quran dan hadis yang sesuai dengan solidaritas dan pantang menyerah dalam menggapai impian
 Pada bagian footer sesuaikan dengan desain pada umumnya sebuah website
 
