@@ -427,7 +427,7 @@ terdapat tombol pelajari selengkapnya yang diarahkan ke link : https://virtueter
 - Team Artistik & BTS
 deskripsi : Team Artistik Team Artistik Angkatan Veterna adalah wadah kolaborasi, imajinasi, dan panggung eksekusi seni bagi para santri Veterna yang siap mengukir kenangan manis di penghujung masa santri. BTS (Behind The Scene) bukan sekadar rekaman di balik layar, melainkan saksi bisu dari setiap tetes keringat, tawa, perjuangan, dan kerja keras yang tidak terlihat di atas panggung utama.
 Gambar ukuran 16.9 : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/coban%20talun%20veterna.png?raw=true
-terdapat tombol pelajari selengkapnya yang diarahkan ke link :
+terdapat tombol pelajari selengkapnya yang diarahkan ke link : https://www.msn.com/id-id?ocid=wispr&pc=u477&AR=2
 2. organisasi
 -	GPH (Gerakan Pandu hidayatullah)
 Logo ukuran 1.1 : https://github.com/virtueterna28/GPH/blob/main/gph.png?raw=true
@@ -569,3 +569,6 @@ Deskripsi : kegiatan di luar jam pelajaran sekolah untuk memperdalam ilmu agama,
 Gambar ukuran 16.9 : 
 Gaya desain: bersih, minimalis, dan berjiwa muda. Gunakan palet warna khas yaitu (biru #233686) dengan animasi halus. Sertakan tombol-tombol ajakan bertindak (CTA) seperti  “Hubungi Kami” dan website tersebut disertakan referensi quran dan hadis yang sesuai dengan solidaritas dan pantang menyerah dalam menggapai impian
 Pada bagian footer sesuaikan dengan desain pada umumnya sebuah website
+
+catatan : pada bagian yang belum tersisi, disediakan ruang kosong untuk programer dapat diganti kodingan yang belum terisi pada  satu web tersebut
+buat dengan tab yang berbeda pada setiap bagian : beranda, galery, storyboard, leadership dan members
