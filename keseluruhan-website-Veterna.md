@@ -1,4 +1,4 @@
-Buatkan sebuah website angkatan dengan modern, elegan, dan informatif untuk " Virtu Eterna ", sebuah angkatan  ke 28 di lingkungan SMA pondok pesantren Ar-Rohmah putra Malang pada tahun 2024 - 2027 .Website tersebut memiliki animasi gerakan tersendiri dan tambahkan elemen yang sesuai dengan konten. Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, dan dibuka dengan tulisan basmalah serta tulisaan welcome, 
+Ini sebuah website angkatan dengan modern, elegan, dan informatif untuk " Virtu Eterna ", sebuah angkatan  ke 28 di lingkungan SMA pondok pesantren Ar-Rohmah putra Malang pada tahun 2024 - 2027 .Website tersebut memiliki animasi gerakan tersendiri dan tambahkan elemen yang sesuai dengan konten. Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, dan dibuka dengan tulisan basmalah serta tulisaan welcome, 
 
 buat image slider di bagian home page bagian header dengan image ukuran 16.9 berikut :
 
